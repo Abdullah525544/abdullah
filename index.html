@@ -3,1433 +3,670 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#080B0A" />
-  <title>Abdullah — Digital Creative | Web Designer | UGC Creator | AI Automation</title>
-  <meta name="description" content="Abdullah is a digital creative designing modern websites, high-retention UGC product content, and practical AI automation systems." />
-  <meta name="author" content="Abdullah" />
+  <meta name="theme-color" content="#090A0D" />
+  <title>Abdullah Razzaq — Web Design, UGC Film &amp; AI Automation</title>
+  <meta name="description" content="Portfolio of Abdullah Razzaq — designing modern websites, high-retention 9:16 UGC product films, and practical AI voice &amp; workflow systems." />
+  <meta name="author" content="Abdullah Razzaq" />
 
-  <!-- Open Graph / Meta -->
+  <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Abdullah — Digital Creative | Web Designer | AI Automation" />
-  <meta property="og:description" content="I build digital experiences that look good and work hard. Modern websites, UGC content, and practical AI systems." />
-  <meta property="og:image" content="assets/profile-clean.png" />
-
-  <!-- Twitter Card -->
+  <meta property="og:title" content="Abdullah Razzaq — Digital Craft, UGC Film &amp; AI Systems" />
+  <meta property="og:description" content="Websites, short-form product films, and practical AI automation systems built to convert." />
+  <meta property="og:image" content="assets/profile-studio.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Abdullah — Digital Creative & Technologist" />
-  <meta name="twitter:description" content="I build digital experiences that look good and work hard." />
-  <meta name="twitter:image" content="assets/profile-clean.png" />
+  <meta name="twitter:title" content="Abdullah Razzaq — Digital Craft &amp; AI Systems" />
+  <meta name="twitter:description" content="Websites, short-form product films, and practical AI automation systems." />
+  <meta name="twitter:image" content="assets/profile-studio.jpg" />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23080B0A'/%3E%3Crect x='4' y='4' width='92' height='92' rx='16' fill='none' stroke='%23A5FF65' stroke-width='3'/%3E%3Ctext x='50' y='68' font-family='Manrope, sans-serif' font-size='54' font-weight='800' fill='%23A5FF65' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23090A0D'/%3E%3Crect x='4' y='4' width='92' height='92' rx='18' fill='none' stroke='%23C8FF57' stroke-width='3'/%3E%3Ctext x='50' y='67' font-family='sans-serif' font-size='52' font-weight='800' fill='%23C8FF57' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
 
-  <!-- Google Fonts: Manrope & JetBrains Mono -->
+  <!-- Fonts: Instrument Serif + Plus Jakarta Sans + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Core Stylesheet -->
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
 
   <!-- =========================================================================
-       NAVIGATION BAR (Section 8)
+       NAVIGATION (Primary CTA always reachable on Desktop & Mobile)
        ========================================================================= -->
-  <header class="navbar" id="navbar">
-    <div class="container navbar-container">
-      <!-- Brand Monogram + Wordmark -->
-      <a href="#hero" class="nav-brand" aria-label="Abdullah Homepage">
-        <span class="brand-monogram">A</span>
-        <span>ABDULLAH</span>
+  <header class="site-header" id="siteHeader">
+    <div class="shell header-inner">
+      <a href="#hero" class="brand-lockup" aria-label="Abdullah Razzaq Home">
+        <span class="brand-mark" aria-hidden="true">AR</span>
+        <span class="brand-name">Abdullah Razzaq</span>
       </a>
 
-      <!-- Desktop Nav Links -->
-      <nav class="nav-links" aria-label="Main Navigation">
-        <a href="#work" class="nav-link">Work</a>
-        <a href="#capabilities" class="nav-link">Capabilities</a>
-        <a href="#services" class="nav-link">Services</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#certificates" class="nav-link">Certificates</a>
-        <a href="#contact" class="nav-link">Contact</a>
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#work" class="nav-item">Work</a>
+        <a href="#stack" class="nav-item">Stack</a>
+        <a href="#ugc" class="nav-item">UGC Film</a>
+        <a href="#systems" class="nav-item">AI Systems</a>
+        <a href="#architecture" class="nav-item">Blueprint</a>
+        <a href="#credentials" class="nav-item">Credentials</a>
       </nav>
 
-      <!-- Desktop CTA & Mobile Hamburger -->
-      <div class="nav-actions">
-        <a href="https://calendly.com/info-abdullah1027/30min" target="_blank" rel="noopener noreferrer" class="btn btn-outline-green nav-cta">
-          Book a Call <span class="btn-arrow">→</span>
+      <div class="header-actions">
+        <a
+          href="https://calendly.com/info-abdullah1027/30min"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-volt btn-sm header-cta"
+        >
+          <span>Book a Call</span>
+          <svg class="icon-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
         </a>
-        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation menu" aria-expanded="false">
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
+
+        <button
+          type="button"
+          class="menu-trigger"
+          id="menuTrigger"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
         </button>
       </div>
     </div>
   </header>
 
   <!-- Mobile Navigation Drawer -->
-  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
-    <ul class="mobile-nav-links">
-      <li><a href="#work" class="mobile-nav-link">Work</a></li>
-      <li><a href="#capabilities" class="mobile-nav-link">Capabilities</a></li>
-      <li><a href="#services" class="mobile-nav-link">Services</a></li>
-      <li><a href="#about" class="mobile-nav-link">About</a></li>
-      <li><a href="#certificates" class="mobile-nav-link">Certificates</a></li>
-      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
-    </ul>
-    <a href="https://calendly.com/info-abdullah1027/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%; max-width: 280px;">
-      Book a Call →
-    </a>
-  </div>
-
-  <main>
-    <!-- =========================================================================
-         SECTION 9: HERO SECTION
-         ========================================================================= -->
-    <section class="section hero-section" id="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <!-- Left Column: Typography & Action -->
-          <div class="hero-content hero-content-animated">
-            <div class="hero-eyebrow">
-              <span class="eyebrow-dot"></span>
-              DIGITAL / CREATIVE / AI
-            </div>
-
-            <h1 class="hero-heading" aria-label="I BUILD DIGITAL EXPERIENCES THAT LOOK GOOD AND WORK HARD.">
-              <span class="hero-line hero-line-1"><span class="hero-line-inner">I BUILD DIGITAL</span></span>
-              <span class="hero-line hero-line-2"><span class="hero-line-inner"><span class="neon-highlight">EXPERIENCES</span></span></span>
-              <span class="hero-line hero-line-3"><span class="hero-line-inner">THAT LOOK GOOD</span></span>
-              <span class="hero-line hero-line-4"><span class="hero-line-inner">AND WORK HARD.</span></span>
-            </h1>
-
-            <p class="hero-desc">
-              I design websites, create product-focused content, and build practical AI systems that help businesses turn ideas into useful digital experiences.
-            </p>
-
-            <div class="hero-buttons">
-              <a href="#work" class="btn btn-primary">
-                VIEW MY WORK <span class="btn-arrow">→</span>
-              </a>
-              <a href="https://calendly.com/info-abdullah1027/30min" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                LET'S TALK
-              </a>
-            </div>
-
-            <div class="hero-meta">
-              <span>EST. 2026 // STUDIO ARCHIVE</span>
-              <span>AVAILABLE WORLDWIDE</span>
-            </div>
-          </div>
-
-          <!-- Right Column: Cinematic Portrait with Neon Circular Graphic -->
-          <div class="hero-media-wrapper hero-media-animated">
-            <!-- Vertical Tag -->
-            <span class="hero-vertical-tag">CREATE / BUILD / AUTOMATE</span>
-
-            <div class="portrait-container">
-              <!-- Radial ambient aura -->
-              <div class="portrait-ambient-glow"></div>
-              <!-- Thin Neon Circular Graphic Behind Portrait -->
-              <div class="portrait-neon-ring"></div>
-
-              <!-- Portrait Frame -->
-              <div class="portrait-frame">
-                <img
-                  src="assets/profile-clean.png"
-                  alt="Abdullah — Digital Creative, Web Designer and AI Automation Specialist"
-                  onerror="this.src='assets/profile.png';"
-                  loading="eager"
-                  width="500"
-                  height="500"
-                />
-              </div>
-
-              <!-- Technical Status Badge -->
-              <div class="portrait-badge">
-                <span class="status-dot"></span>
-                <span>AVAILABLE // ACCEPTING CLIENTS</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Scroll Indicator -->
-      <a href="#capabilities" class="hero-scroll" aria-label="Scroll to content">
-        <span>SCROLL</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="12" y1="5" x2="12" y2="19"></line>
-          <polyline points="19 12 12 19 5 12"></polyline>
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+      <a href="#work" class="drawer-link"><span>01</span>Selected Websites</a>
+      <a href="#stack" class="drawer-link"><span>02</span>Conversion Stack</a>
+      <a href="#ugc" class="drawer-link"><span>03</span>9:16 UGC Reels</a>
+      <a href="#systems" class="drawer-link"><span>04</span>AI Systems</a>
+      <a href="#architecture" class="drawer-link"><span>05</span>Architecture Blueprint</a>
+      <a href="#about" class="drawer-link"><span>06</span>About &amp; Principles</a>
+      <a href="#credentials" class="drawer-link"><span>07</span>Verified Credentials</a>
+    </nav>
+    <div class="drawer-footer">
+      <a
+        href="https://calendly.com/info-abdullah1027/30min"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-volt btn-block"
+      >
+        <span>Book a 30-Min Strategy Call</span>
+        <svg class="icon-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
       </a>
-    </section>
+    </div>
+  </div>
 
+  <main id="mainContent">
     <!-- =========================================================================
-         SECTION 10: CAPABILITIES SECTION
+         HERO — CARBON (#090A0D)
          ========================================================================= -->
-    <section class="section bg-secondary" id="capabilities">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">CAPABILITIES / 01—04</span>
-          <h2 class="section-heading">BUILD. CREATE. AUTOMATE.</h2>
-          <p class="section-desc">
-            Websites, content, and intelligent systems — built with purpose.
-          </p>
-        </div>
-
-        <div class="capabilities-layout reveal">
-          <!-- Left: Tab Selectors -->
-          <div class="capabilities-menu" role="tablist" aria-label="Capabilities Selector">
-            <button
-              class="capability-tab is-active"
-              data-cap="web"
-              id="cap-tab-web"
-              role="tab"
-              aria-selected="true"
-              aria-controls="capabilityDisplay"
-              tabindex="0"
-            >
-              <span class="tab-number">01</span>
-              <span class="tab-divider" aria-hidden="true">—</span>
-              <span class="tab-title">WEB DESIGN</span>
-              <span class="tab-arrow" aria-hidden="true">→</span>
-            </button>
-
-            <button
-              class="capability-tab"
-              data-cap="ugc"
-              id="cap-tab-ugc"
-              role="tab"
-              aria-selected="false"
-              aria-controls="capabilityDisplay"
-              tabindex="-1"
-            >
-              <span class="tab-number">02</span>
-              <span class="tab-divider" aria-hidden="true">—</span>
-              <span class="tab-title">UGC & CONTENT</span>
-              <span class="tab-arrow" aria-hidden="true">→</span>
-            </button>
-
-            <button
-              class="capability-tab"
-              data-cap="ai"
-              id="cap-tab-ai"
-              role="tab"
-              aria-selected="false"
-              aria-controls="capabilityDisplay"
-              tabindex="-1"
-            >
-              <span class="tab-number">03</span>
-              <span class="tab-divider" aria-hidden="true">—</span>
-              <span class="tab-title">AI AUTOMATION</span>
-              <span class="tab-arrow" aria-hidden="true">→</span>
-            </button>
-
-            <button
-              class="capability-tab"
-              data-cap="growth"
-              id="cap-tab-growth"
-              role="tab"
-              aria-selected="false"
-              aria-controls="capabilityDisplay"
-              tabindex="-1"
-            >
-              <span class="tab-number">04</span>
-              <span class="tab-divider" aria-hidden="true">—</span>
-              <span class="tab-title">DIGITAL GROWTH</span>
-              <span class="tab-arrow" aria-hidden="true">→</span>
-            </button>
+    <section class="hero" id="hero">
+      <div class="shell hero-shell">
+        <div class="hero-masthead">
+          <div class="hero-kicker-row">
+            <span class="live-status">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>ACCEPTING 2026 CLIENT PROJECTS</span>
+            </span>
           </div>
 
-          <!-- Right: Detailed Dynamic Visual Display Panel -->
-          <div class="capability-panel" id="capabilityDisplay" role="tabpanel" aria-labelledby="cap-tab-web">
-            <div class="panel-tag-row">
-              <span class="panel-spec-number" id="capNumber">01 / SPECIFICATION</span>
-              <span class="panel-spec-badge" id="capBadge">ENGINEERED FOR PRODUCTION</span>
+          <h1 class="hero-title">
+            <span class="title-line">
+              <span class="title-reveal">
+                Digital craft that
+                <span class="word-slot" id="heroWordSlot">
+                  <span class="sr-only">performs</span>
+                  <em class="word-item is-active" aria-hidden="true">performs</em>
+                  <em class="word-item" aria-hidden="true">converts</em>
+                  <em class="word-item" aria-hidden="true">delivers</em>
+                  <em class="word-item" aria-hidden="true">scales</em>
+                </span>
+              </span>
+            </span>
+            <span class="title-line"><span class="title-reveal">— websites, films &amp;&nbsp;AI.</span></span>
+          </h1>
+
+          <div class="hero-subbar">
+            <p class="hero-lead">
+              I design conversion-focused websites, produce 9:16 product UGC reels, and build practical n8n &amp; voice AI systems that run around the clock.
+            </p>
+            <div class="hero-cta-group">
+              <a
+                href="https://calendly.com/info-abdullah1027/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-volt"
+              >
+                <span>Book Strategy Call</span>
+                <svg class="icon-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="#work" class="btn btn-ghost">
+                <span>Explore Selected Work</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Stageshow Workbench + Studio Monochrome Portrait -->
+        <div class="hero-workspace">
+          <!-- Left: Stageshow Interactive Studio Console -->
+          <div class="stage-console" id="heroStageConsole">
+            <div class="stage-toolbar">
+              <div class="segmented-control" role="tablist" aria-label="Interactive discipline preview">
+                <span class="segmented-pill" id="stageTabPill" aria-hidden="true"></span>
+                <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-stage="web" id="tabWeb">
+                  <span class="seg-idx">01</span> Web Craft
+                </button>
+                <button type="button" class="seg-btn" role="tab" aria-selected="false" data-stage="ugc" id="tabUgc">
+                  <span class="seg-idx">02</span> 9:16 Film
+                </button>
+                <button type="button" class="seg-btn" role="tab" aria-selected="false" data-stage="ai" id="tabAi">
+                  <span class="seg-idx">03</span> AI Voice
+                </button>
+              </div>
+              <span class="stage-telemetry mono-meta" id="stageTelemetry">STAGE 01 // WEB ARCHITECTURE</span>
             </div>
 
-            <div class="capability-panel-content" id="capPanelContent">
-              <h3 class="panel-title" id="capTitle">WEB DESIGN & ARCHITECTURE</h3>
-              <p class="panel-desc" id="capDesc">
-                Modern, high-performance web applications and brand websites built with precision engineering, responsive layouts, 60fps micro-interactions, and conversion-optimized structure.
-              </p>
-
-              <!-- Dynamic Real Project Media Preview -->
-              <div class="capability-preview-box" id="capMediaWrapper">
-                <div class="capability-preview-media">
-                  <img
-                    id="capPreviewImg"
-                    src="https://i.ytimg.com/vi/MEr43Q2GdkM/maxresdefault.jpg"
-                    alt="Precision Focused Healthcare Website Project Preview"
-                    loading="lazy"
-                  />
-                  <div class="preview-media-overlay"></div>
-                  <div class="preview-media-header">
-                    <span class="preview-media-tag" id="capMediaTag">FEATURED // HEALTHCARE PLATFORM</span>
-                    <span class="preview-media-live">● PRODUCTION READY</span>
+            <div class="stage-viewport">
+              <!-- Scene 01: Web Architecture Stage (Architectural Frame, Zero Overlapping Overlay) -->
+              <div class="stage-scene is-active" data-scene="web" role="tabpanel" aria-labelledby="tabWeb">
+                <div class="studio-frame" id="heroWebFrame">
+                  <div class="studio-frame-bar">
+                    <span class="frame-tag" id="heroWebTag">01 // VITALIS</span>
+                    <button
+                      type="button"
+                      class="chrome-play-btn"
+                      id="heroWebPlay"
+                      data-video-id="MEr43Q2GdkM"
+                      data-video-title="Precision Focused Healthcare — Website Walkthrough"
+                    >
+                      Play Walkthrough ↗
+                    </button>
                   </div>
-                  <div class="preview-media-caption" id="capMediaCaption">
-                    Precision Focused Healthcare — Patient Pathway Experience
+                  <div class="studio-frame-canvas">
+                    <img
+                      src="https://i.ytimg.com/vi/MEr43Q2GdkM/maxresdefault.jpg"
+                      alt="Precision Focused Healthcare website preview"
+                      class="browser-shot"
+                      id="heroWebImg"
+                    />
+                  </div>
+                  <div class="studio-frame-foot">
+                    <div class="frame-caption">
+                      <div class="sat-title" id="heroWebTitle">Precision Focused Healthcare</div>
+                      <div class="sat-meta" id="heroWebMeta">Clear patient pathways, clinician trust &amp; direct booking conversion.</div>
+                    </div>
+                    <div class="frame-nav" aria-label="Featured website switcher">
+                      <button type="button" class="frame-step-btn" id="heroWebPrev" aria-label="Previous website showcase">‹</button>
+                      <span class="mono-meta frame-index" id="heroWebIndex">01 / 05</span>
+                      <button type="button" class="frame-step-btn" id="heroWebNext" aria-label="Next website showcase">›</button>
+                    </div>
                   </div>
                 </div>
               </div>
 
-              <!-- Deliverables Grid -->
-              <div class="panel-deliverables">
-                <p class="deliverables-label">PRIMARY DELIVERABLES & CAPABILITIES</p>
-                <ul class="deliverables-list" id="capDeliverables">
-                  <li>Custom Design Systems & Typography</li>
-                  <li>Next.js, Vite & Modern Vanilla Stacks</li>
-                  <li>Mobile-First Fluid Responsiveness</li>
-                  <li>SEO & Core Web Vitals Optimization</li>
-                  <li>CMS Integration & Headless Systems</li>
-                  <li>Interactive Prototyping & Motion</li>
-                </ul>
+              <!-- Scene 02: 9:16 UGC Phone Stage -->
+              <div class="stage-scene" data-scene="ugc" role="tabpanel" aria-labelledby="tabUgc" hidden>
+                <div class="ugc-stage-layout">
+                  <div class="ugc-stage-copy">
+                    <span class="sat-label">SHORT-FORM REEL DECK // 11 FILMS</span>
+                    <div class="ugc-stage-heading">9:16 visuals built for the first 3 seconds.</div>
+                    <p class="ugc-stage-text">Macro product texture, crisp lighting, and native social pacing across hair care, skincare, watches, and fragrance.</p>
+                    <div class="ugc-stage-switcher" id="heroUgcSelector">
+                      <button type="button" class="reel-chip is-active" data-reel-idx="0">Hair Oil Macro</button>
+                      <button type="button" class="reel-chip" data-reel-idx="1">Wrist Roll Watch</button>
+                      <button type="button" class="reel-chip" data-reel-idx="2">Fragrance Mist</button>
+                    </div>
+                  </div>
+
+                  <div class="faux-phone" aria-label="iPhone UGC Reel Preview">
+                    <div class="phone-island" aria-hidden="true"></div>
+                    <div class="phone-status" aria-hidden="true">
+                      <span>9:41</span>
+                      <span>5G</span>
+                    </div>
+                    <div class="phone-screen">
+                      <img
+                        id="heroPhoneImg"
+                        src="https://i.ytimg.com/vi/7E-zWxOlALw/maxresdefault.jpg"
+                        alt="Hair Oil — Application and Texture Reel preview"
+                        class="phone-video-poster"
+                      />
+                      <div class="phone-screen-overlay">
+                        <span class="phone-reel-tag" id="heroPhoneTag">HAIR OIL // 9:16</span>
+                        <div class="phone-reel-title" id="heroPhoneTitle">Application &amp; Texture Reel</div>
+                        <button
+                          type="button"
+                          class="phone-watch-btn"
+                          id="heroPhonePlayBtn"
+                          data-video-id="7E-zWxOlALw"
+                          data-video-title="Hair Oil — Application & Texture Reel"
+                          data-portrait="true"
+                        >
+                          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <polygon points="6 4 20 12 6 20 6 4" />
+                          </svg>
+                          <span>Watch 9:16 Film</span>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
 
-              <div class="panel-action-row">
-                <a href="#work" class="btn btn-outline-green" id="capLink">
-                  VIEW WEBSITE PROJECTS →
-                </a>
+              <!-- Scene 03: AI Voice & n8n Console Simulator -->
+              <div class="stage-scene" data-scene="ai" role="tabpanel" aria-labelledby="tabAi" hidden>
+                <div class="ai-console">
+                  <div class="ai-console-top">
+                    <div class="ai-call-header">
+                      <span class="ai-pulse-ring" id="aiPulseDot" aria-hidden="true"></span>
+                      <div>
+                        <div class="ai-agent-name">Inbound AI Receptionist</div>
+                        <div class="ai-agent-state" id="aiStateText">Standby — simulate an inbound client inquiry</div>
+                      </div>
+                    </div>
+                    <button type="button" class="btn btn-volt btn-sm" id="simulateCallBtn">
+                      Simulate Live Call
+                    </button>
+                  </div>
+
+                  <!-- Multi-height Acoustic Oscilloscope -->
+                  <div class="ai-waveform" id="aiWaveform" aria-hidden="true">
+                    <span style="--bar-h: 0.35"></span>
+                    <span style="--bar-h: 0.65"></span>
+                    <span style="--bar-h: 0.45"></span>
+                    <span style="--bar-h: 0.92"></span>
+                    <span style="--bar-h: 0.58"></span>
+                    <span style="--bar-h: 0.80"></span>
+                    <span style="--bar-h: 0.42"></span>
+                    <span style="--bar-h: 1.00"></span>
+                    <span style="--bar-h: 0.72"></span>
+                    <span style="--bar-h: 0.50"></span>
+                    <span style="--bar-h: 0.88"></span>
+                    <span style="--bar-h: 0.60"></span>
+                    <span style="--bar-h: 0.94"></span>
+                    <span style="--bar-h: 0.48"></span>
+                    <span style="--bar-h: 0.76"></span>
+                    <span style="--bar-h: 0.40"></span>
+                  </div>
+
+                  <div class="ai-transcript-window" id="aiTranscript">
+                    <div class="tx-line is-visible">
+                      <span class="tx-role">SYSTEM</span>
+                      <span class="tx-msg">n8n webhook ready — press Simulate Live Call to trace intake to booking.</span>
+                    </div>
+                  </div>
+
+                  <div class="ai-mini-nodes" id="aiMiniNodes">
+                    <div class="mini-node is-done" data-step="0">
+                      <span class="node-kicker">01</span>
+                      <span>Intake</span>
+                    </div>
+                    <div class="mini-node" data-step="1">
+                      <span class="node-kicker">02</span>
+                      <span>Qualify</span>
+                    </div>
+                    <div class="mini-node" data-step="2">
+                      <span class="node-kicker">03</span>
+                      <span>CRM Sync</span>
+                    </div>
+                    <div class="mini-node" data-step="3">
+                      <span class="node-kicker">04</span>
+                      <span>Booked</span>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
+
+          <!-- Right: Studio Editorial Portrait & Dossier -->
+          <aside class="portrait-dossier">
+            <div class="portrait-studio-well">
+              <img
+                src="assets/profile-studio.jpg"
+                alt="Abdullah Razzaq — Digital Creative, Web Designer and AI Automation Specialist"
+                class="portrait-img"
+                width="1024"
+                height="1024"
+              />
+              <div class="portrait-vignette" aria-hidden="true"></div>
+              <div class="portrait-overlay-caption">
+                <span class="mono-meta">STUDIO DOSSIER</span>
+                <div class="portrait-role">Websites · Product UGC · AI Agents</div>
+              </div>
+            </div>
+
+            <div class="dossier-meta">
+              <div class="dossier-row">
+                <span class="dossier-key">Disciplines</span>
+                <span class="dossier-val">3 Core Practices</span>
+              </div>
+              <div class="dossier-row">
+                <span class="dossier-key">Base</span>
+                <span class="dossier-val">Pakistan · Remote Worldwide</span>
+              </div>
+              <div class="dossier-row">
+                <span class="dossier-key">Verified</span>
+                <span class="dossier-val">n8n AI &amp; Digital Marketing</span>
+              </div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
     <!-- =========================================================================
-         SECTION 11: SELECTED WEBSITE PROJECTS
+         SECTION 01: SELECTED WEBSITES — WARM PAPER (#F2EFE9) HARD-EDGE SWITCH
          ========================================================================= -->
-    <section class="section bg-primary" id="work">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">SELECTED WORK</span>
-          <h2 class="section-heading">DIGITAL EXPERIENCES, BUILT WITH PURPOSE.</h2>
-          <p class="section-desc">
-            A selection of website projects and digital experiences. Real work, engineered for engagement and performance.
+    <section class="section section-paper" id="work">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow eyebrow-paper">01 / SELECTED WEBSITES</span>
+            <h2 class="section-title section-title-paper">Websites engineered for clarity &amp; <em>conversion.</em></h2>
+          </div>
+          <p class="section-intro section-intro-paper">
+            Five website builds spanning healthcare pathways, calm self-care apps, B2B industrial supply, dental booking, and AI SaaS. Click any project to watch the walkthrough.
           </p>
         </div>
 
-        <div class="projects-grid">
-          <!-- Top Featured Project: Precision Focused Healthcare (MEr43Q2GdkM) -->
-          <article class="project-card-featured reveal">
-            <div
-              class="project-media"
-              data-video-id="MEr43Q2GdkM"
-              data-video-title="Precision Focused Healthcare — Website Project"
-              role="button"
-              tabindex="0"
-              aria-label="Play Precision Focused Healthcare video demo"
-            >
-              <img
-                src="https://i.ytimg.com/vi/MEr43Q2GdkM/maxresdefault.jpg"
-                alt="Precision Focused Healthcare website demonstration preview"
-                loading="lazy"
-                onerror="this.src='https://i.ytimg.com/vi/MEr43Q2GdkM/hqdefault.jpg';"
-              />
-              <div class="play-overlay">
-                <span class="play-button-icon">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </span>
-              </div>
-            </div>
+        <!-- Featured Project 01 -->
+        <article class="featured-project featured-project-paper">
+          <button
+            type="button"
+            class="featured-media-btn"
+            data-video-id="MEr43Q2GdkM"
+            data-video-title="Precision Focused Healthcare — Website Walkthrough"
+            aria-label="Play Precision Focused Healthcare website walkthrough"
+          >
+            <img
+              src="https://i.ytimg.com/vi/MEr43Q2GdkM/maxresdefault.jpg"
+              alt="Precision Focused Healthcare website preview"
+              width="1280"
+              height="720"
+            />
+            <span class="media-play-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="6 4 20 12 6 20 6 4" />
+              </svg>
+              <span>Watch Demo</span>
+            </span>
+          </button>
 
-            <div class="project-info">
+          <div class="featured-body">
+            <div class="project-index-line project-index-paper">
+              <span>FEATURED // 01</span>
+              <span>HEALTHCARE PLATFORM</span>
+            </div>
+            <h3 class="featured-title featured-title-paper">Precision Focused Healthcare</h3>
+            <p class="featured-copy featured-copy-paper">
+              High-trust medical web experience built around structured patient pathways, clinician credibility, clear contrast hierarchy, and frictionless booking.
+            </p>
+            <dl class="spec-pair-list spec-pair-paper">
               <div>
-                <div class="project-meta-row">
-                  <span>FEATURED // 01</span>
-                  <span>HEALTHCARE / PLATFORM</span>
-                </div>
-                <h3 class="project-title">Precision Focused Healthcare</h3>
-                <p class="project-desc">
-                  A high-clarity healthcare web experience built with patient trust at its core. Features structured care pathways, clear doctor credentials, clean contrast typography, and frictionless booking flows.
-                </p>
+                <dt>Focus</dt>
+                <dd>Patient Pathways &amp; Consultation Booking</dd>
               </div>
+              <div>
+                <dt>Craft</dt>
+                <dd>Accessible Contrast &amp; Responsive Grid</dd>
+              </div>
+            </dl>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="btn btn-ink"
+                data-video-id="MEr43Q2GdkM"
+                data-video-title="Precision Focused Healthcare — Website Walkthrough"
+              >
+                <span>Watch Walkthrough</span>
+                <svg class="icon-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
               <a
                 href="https://youtu.be/MEr43Q2GdkM"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="project-action-link"
-                data-video-id="MEr43Q2GdkM"
-                data-video-title="Precision Focused Healthcare"
+                class="btn btn-paper-ghost"
               >
-                VIEW PROJECT DEMO
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
+                <span>YouTube ↗</span>
               </a>
             </div>
-          </article>
-
-          <!-- Secondary Grid (Row 1 & 2) -->
-          <div class="projects-subgrid">
-            <!-- Project 2: Mindful — Daily Check-In (wIqwLIjSB2E) -->
-            <article class="project-card reveal">
-              <div
-                class="project-media"
-                data-video-id="wIqwLIjSB2E"
-                data-video-title="Mindful — Daily Check-In App Showcase"
-                role="button"
-                tabindex="0"
-                aria-label="Play Mindful project video demo"
-              >
-                <img
-                  src="https://i.ytimg.com/vi/wIqwLIjSB2E/maxresdefault.jpg"
-                  alt="Mindful Daily Check-In website preview"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/wIqwLIjSB2E/hqdefault.jpg';"
-                />
-                <div class="play-overlay">
-                  <span class="play-button-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                    </svg>
-                  </span>
-                </div>
-              </div>
-
-              <div class="project-info">
-                <div>
-                  <div class="project-meta-row">
-                    <span>PROJECT // 02</span>
-                    <span>APP / EDITORIAL</span>
-                  </div>
-                  <h3 class="project-title">Mindful — Daily Check-In</h3>
-                  <p class="project-desc">
-                    Minimalist digital product website designed with calm pacing, daily reflection previews, and editorial spacing that builds emotional connection.
-                  </p>
-                </div>
-                <a
-                  href="https://youtu.be/wIqwLIjSB2E"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-action-link"
-                  data-video-id="wIqwLIjSB2E"
-                  data-video-title="Mindful — Daily Check-In"
-                >
-                  VIEW PROJECT DEMO
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-            </article>
-
-            <!-- Project 3: Website Project 01 (In9nWHJ5Gxw) -->
-            <article class="project-card reveal">
-              <div
-                class="project-media"
-                data-video-id="In9nWHJ5Gxw"
-                data-video-title="Website Project 01 — Modern Brand Studio"
-                role="button"
-                tabindex="0"
-                aria-label="Play Website Project 01 video demo"
-              >
-                <img
-                  src="https://i.ytimg.com/vi/In9nWHJ5Gxw/maxresdefault.jpg"
-                  alt="Website Project 01 demonstration preview"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/In9nWHJ5Gxw/hqdefault.jpg';"
-                />
-                <div class="play-overlay">
-                  <span class="play-button-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                    </svg>
-                  </span>
-                </div>
-              </div>
-
-              <div class="project-info">
-                <div>
-                  <div class="project-meta-row">
-                    <span>PROJECT // 03</span>
-                    <span>BRAND / STUDIO</span>
-                  </div>
-                  <h3 class="project-title">Website Project 01</h3>
-                  <p class="project-desc">
-                    Dynamic agency showcase engineered with high-contrast typography, modular sections, and smooth visual transitions that highlight creative capability.
-                  </p>
-                </div>
-                <a
-                  href="https://youtu.be/In9nWHJ5Gxw"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-action-link"
-                  data-video-id="In9nWHJ5Gxw"
-                  data-video-title="Website Project 01"
-                >
-                  VIEW PROJECT DEMO
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-            </article>
           </div>
+        </article>
 
-          <!-- Secondary Grid (Row 2) -->
-          <div class="projects-subgrid">
-            <!-- Project 4: Website Project 02 (USwXixnEe1k) -->
-            <article class="project-card reveal">
-              <div
-                class="project-media"
-                data-video-id="USwXixnEe1k"
-                data-video-title="Website Project 02 — Kinetic Commerce"
-                role="button"
-                tabindex="0"
-                aria-label="Play Website Project 02 video demo"
-              >
-                <img
-                  src="https://i.ytimg.com/vi/USwXixnEe1k/maxresdefault.jpg"
-                  alt="Website Project 02 demonstration preview"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/USwXixnEe1k/hqdefault.jpg';"
-                />
-                <div class="play-overlay">
-                  <span class="play-button-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                    </svg>
-                  </span>
-                </div>
-              </div>
-
-              <div class="project-info">
-                <div>
-                  <div class="project-meta-row">
-                    <span>PROJECT // 04</span>
-                    <span>COMMERCE / UI</span>
-                  </div>
-                  <h3 class="project-title">Website Project 02</h3>
-                  <p class="project-desc">
-                    Complete e-commerce experience built around fast page loads, clear call-to-actions, responsive product grids, and intuitive checkout architecture.
-                  </p>
-                </div>
-                <a
-                  href="https://youtu.be/USwXixnEe1k"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-action-link"
-                  data-video-id="USwXixnEe1k"
-                  data-video-title="Website Project 02"
-                >
-                  VIEW PROJECT DEMO
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-            </article>
-
-            <!-- Project 5: Website Project 03 (wR4eg1iAATs) -->
-            <article class="project-card reveal">
-              <div
-                class="project-media"
-                data-video-id="wR4eg1iAATs"
-                data-video-title="Website Project 03 — Digital Experience Platform"
-                role="button"
-                tabindex="0"
-                aria-label="Play Website Project 03 video demo"
-              >
-                <img
-                  src="https://i.ytimg.com/vi/wR4eg1iAATs/maxresdefault.jpg"
-                  alt="Website Project 03 demonstration preview"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/wR4eg1iAATs/hqdefault.jpg';"
-                />
-                <div class="play-overlay">
-                  <span class="play-button-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                    </svg>
-                  </span>
-                </div>
-              </div>
-
-              <div class="project-info">
-                <div>
-                  <div class="project-meta-row">
-                    <span>PROJECT // 05</span>
-                    <span>PLATFORM / ARCHITECTURE</span>
-                  </div>
-                  <h3 class="project-title">Website Project 03</h3>
-                  <p class="project-desc">
-                    Full-scale digital platform engineered with clean typography hierarchy, dark mode surfaces, and modular components built for rapid scalability.
-                  </p>
-                </div>
-                <a
-                  href="https://youtu.be/wR4eg1iAATs"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="project-action-link"
-                  data-video-id="wR4eg1iAATs"
-                  data-video-title="Website Project 03"
-                >
-                  VIEW PROJECT DEMO
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================================
-         SECTION 12: UGC AND PRODUCT CONTENT
-         ========================================================================= -->
-    <section class="section bg-card" id="ugc">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="ugc-header-row">
-            <span class="section-label">UGC / PRODUCT CONTENT</span>
-            <div class="ugc-status-indicator" aria-label="11 original short-form videos in autonomous single row">
-              <span class="status-indicator-dot"></span>
-              <span>11 SHORTS // SINGLE ROW FEED</span>
-            </div>
-          </div>
-          <h2 class="section-heading">MADE FOR THE FEED.</h2>
-          <p class="section-desc">
-            Product-focused creative and short-form content built for social platforms.
-          </p>
-        </div>
-      </div>
-
-      <!-- Single Horizontal Row Marquee Track (Strictly 11 Unique Cards, No Duplicates) -->
-      <div class="ugc-marquee-section reveal">
-        <!-- Edge Gradient Shadows for Polished Visual Finish -->
-        <div class="ugc-edge-fade ugc-fade-left" aria-hidden="true"></div>
-        <div class="ugc-edge-fade ugc-fade-right" aria-hidden="true"></div>
-
-        <div
-          class="ugc-marquee-viewport"
-          id="ugcMarqueeViewport"
-          tabindex="0"
-          role="region"
-          aria-label="UGC video carousel. 11 original product videos moving in a single horizontal row. Hover or focus to pause."
-        >
-          <div class="ugc-track" id="ugcTrack">
-            <!-- 1. Hair Oil 1 (7E-zWxOlALw) -->
-            <a
-              href="https://youtube.com/shorts/7E-zWxOlALw?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="7E-zWxOlALw"
-              data-video-title="Hair Oil — Application & Texture Reel"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Hair Oil — Application & Texture Reel"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/7E-zWxOlALw/hqdefault.jpg"
-                  alt="Hair Oil application reel thumbnail"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/7E-zWxOlALw/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">HAIR OIL</span>
-                <h4 class="ugc-title">Application & Texture Reel</h4>
-              </div>
-            </a>
-
-            <!-- 2. Hair Oil 2 (nNY83tZYHNg) -->
-            <a
-              href="https://youtube.com/shorts/nNY83tZYHNg?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="nNY83tZYHNg"
-              data-video-title="Hair Oil — Scalp Routine & Benefits"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Hair Oil — Scalp Routine & Benefits"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/nNY83tZYHNg/hqdefault.jpg"
-                  alt="Hair Oil scalp routine reel thumbnail"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/nNY83tZYHNg/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">HAIR OIL</span>
-                <h4 class="ugc-title">Scalp Routine & Benefits</h4>
-              </div>
-            </a>
-
-            <!-- 3. Hair Oil 3 (vS-BWQJIKIQ) -->
-            <a
-              href="https://youtube.com/shorts/vS-BWQJIKIQ?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="vS-BWQJIKIQ"
-              data-video-title="Hair Oil — Macro Dropper & Bottle Showcase"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Hair Oil — Macro Dropper & Bottle Showcase"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/vS-BWQJIKIQ/hqdefault.jpg"
-                  alt="Hair Oil macro dropper video preview"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/vS-BWQJIKIQ/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">HAIR OIL</span>
-                <h4 class="ugc-title">Macro Dropper & Purity</h4>
-              </div>
-            </a>
-
-            <!-- 4. Skincare (uk0Egv4TspY) -->
-            <a
-              href="https://youtube.com/shorts/uk0Egv4TspY?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="uk0Egv4TspY"
-              data-video-title="Skincare — Daily Glow Routine"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Skincare — Daily Glow Routine"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/uk0Egv4TspY/hqdefault.jpg"
-                  alt="Skincare routine short preview"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/uk0Egv4TspY/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">SKINCARE</span>
-                <h4 class="ugc-title">Daily Glow & Texture</h4>
-              </div>
-            </a>
-
-            <!-- 5. Watch 1 (XOl3vkg-HM8) -->
-            <a
-              href="https://youtube.com/shorts/XOl3vkg-HM8?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="XOl3vkg-HM8"
-              data-video-title="Timepiece — Macro Dial & Bezel"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Timepiece — Macro Dial & Bezel"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/XOl3vkg-HM8/hqdefault.jpg"
-                  alt="Watch dial macro video preview"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/XOl3vkg-HM8/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">WATCH</span>
-                <h4 class="ugc-title">Macro Dial & Craftsmanship</h4>
-              </div>
-            </a>
-
-            <!-- 6. Watch 2 (NwsMC_wqVPM) -->
-            <a
-              href="https://youtube.com/shorts/NwsMC_wqVPM?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="NwsMC_wqVPM"
-              data-video-title="Watch — Dynamic Wrist Roll"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Watch — Dynamic Wrist Roll"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/NwsMC_wqVPM/hqdefault.jpg"
-                  alt="Watch wrist roll preview"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/NwsMC_wqVPM/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">WATCH</span>
-                <h4 class="ugc-title">Dynamic Wrist Roll Reel</h4>
-              </div>
-            </a>
-
-            <!-- 7. Watch 3 (4ZG2_j5i7nk) -->
-            <a
-              href="https://youtu.be/4ZG2_j5i7nk"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="4ZG2_j5i7nk"
-              data-video-title="Timepiece — Studio Precision Lighting"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Timepiece — Studio Precision Lighting"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/4ZG2_j5i7nk/hqdefault.jpg"
-                  alt="Watch studio lighting video preview"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/4ZG2_j5i7nk/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">WATCH</span>
-                <h4 class="ugc-title">Studio Precision Lighting</h4>
-              </div>
-            </a>
-
-            <!-- 8. Fragrance 1 (UWed2OYzINY) -->
-            <a
-              href="https://youtube.com/shorts/UWed2OYzINY?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="UWed2OYzINY"
-              data-video-title="Perfume — Bottle Silhouette & Notes"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Perfume — Bottle Silhouette & Notes"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/UWed2OYzINY/hqdefault.jpg"
-                  alt="Perfume bottle video preview"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/UWed2OYzINY/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">FRAGRANCE</span>
-                <h4 class="ugc-title">Bottle Silhouette & Notes</h4>
-              </div>
-            </a>
-
-            <!-- 9. Fragrance 2 (5fAPOmSdLy0) -->
-            <a
-              href="https://youtube.com/shorts/5fAPOmSdLy0?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="5fAPOmSdLy0"
-              data-video-title="Fragrance — Cinematic Atomizer Mist"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Fragrance — Cinematic Atomizer Mist"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/5fAPOmSdLy0/hqdefault.jpg"
-                  alt="Fragrance mist video preview"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/5fAPOmSdLy0/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">FRAGRANCE</span>
-                <h4 class="ugc-title">Atomizer Mist & Aesthetics</h4>
-              </div>
-            </a>
-
-            <!-- 10. Product Ad 1 (osmQ1uB2PzE) -->
-            <a
-              href="https://youtube.com/shorts/osmQ1uB2PzE?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="osmQ1uB2PzE"
-              data-video-title="Product Ad — High-Impact Motion Hook"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Product Ad — High-Impact Motion Hook"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/osmQ1uB2PzE/hqdefault.jpg"
-                  alt="Product Ad motion hook preview"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/osmQ1uB2PzE/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">PRODUCT AD</span>
-                <h4 class="ugc-title">High-Impact Motion Hook</h4>
-              </div>
-            </a>
-
-            <!-- 11. Product Ad 2 (cH_I_RODHzE) -->
-            <a
-              href="https://youtube.com/shorts/cH_I_RODHzE?feature=share"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="ugc-card"
-              data-video-id="cH_I_RODHzE"
-              data-video-title="Product Ad — Minimal Editorial Commercial"
-              data-portrait="true"
-              role="button"
-              tabindex="0"
-              aria-label="Play Product Ad — Minimal Editorial Commercial"
-            >
-              <div class="ugc-media-box">
-                <img
-                  src="https://i.ytimg.com/vi/cH_I_RODHzE/hqdefault.jpg"
-                  alt="Product commercial preview"
-                  class="ugc-thumbnail"
-                  loading="lazy"
-                  onerror="this.src='https://i.ytimg.com/vi/cH_I_RODHzE/mqdefault.jpg';"
-                />
-                <div class="ugc-gradient-overlay"></div>
-                <div class="ugc-play-indicator" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-              </div>
-              <div class="ugc-card-content">
-                <span class="ugc-category-tag">PRODUCT AD</span>
-                <h4 class="ugc-title">Minimal Commercial Film</h4>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <!-- Marquee Interactive Hint / Subtle Navigation Controls -->
-        <div class="container ugc-nav-bar">
-          <div class="ugc-nav-hint">
-            <span class="hint-bullet"></span>
-            <span>HOVER OR FOCUS CARD TO PAUSE // CLICK TO PLAY IN FULL 9:16</span>
-          </div>
-          <div class="ugc-nav-controls">
-            <button class="ugc-nav-btn" id="ugcPrevBtn" aria-label="Scroll left in UGC feed">←</button>
-            <button class="ugc-nav-btn" id="ugcPauseBtn" aria-label="Pause or resume auto scroll">❚❚</button>
-            <button class="ugc-nav-btn" id="ugcNextBtn" aria-label="Scroll right in UGC feed">→</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================================
-         SECTION 13: CREATIVE PROCESS
-         ========================================================================= -->
-    <section class="section bg-secondary" id="process">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">THE PROCESS</span>
-          <h2 class="section-heading">GOOD WORK STARTS WITH THE RIGHT QUESTIONS.</h2>
-          <p class="section-desc">
-            A methodical six-phase roadmap ensuring every design, video, and automation script delivers tangible business results.
-          </p>
-        </div>
-
-        <div class="process-timeline reveal">
-          <!-- Animated Horizontal Track Line (Desktop) -->
-          <div class="timeline-track-line">
-            <span class="timeline-track-line-progress"></span>
-          </div>
-
-          <!-- Step 1: Problem -->
-          <div class="process-step">
-            <div class="step-node-header">
-              <span class="step-node-circle">01</span>
-              <span class="step-code">// DISCOVERY</span>
-            </div>
-            <h3 class="step-title">PROBLEM</h3>
-            <p class="step-desc">
-              Deconstructing business objectives, user bottlenecks, and conversion drop-offs before writing a single line of code.
-            </p>
-          </div>
-
-          <!-- Step 2: Research -->
-          <div class="process-step">
-            <div class="step-node-header">
-              <span class="step-node-circle">02</span>
-              <span class="step-code">// ANALYSIS</span>
-            </div>
-            <h3 class="step-title">RESEARCH</h3>
-            <p class="step-desc">
-              Analyzing competitive benchmarks, audience psychology, and content hooks that genuinely capture attention.
-            </p>
-          </div>
-
-          <!-- Step 3: Strategy -->
-          <div class="process-step">
-            <div class="step-node-header">
-              <span class="step-node-circle">03</span>
-              <span class="step-code">// BLUEPRINT</span>
-            </div>
-            <h3 class="step-title">STRATEGY</h3>
-            <p class="step-desc">
-              Defining site architecture, messaging hierarchy, workflow routing, and high-retention video formats.
-            </p>
-          </div>
-
-          <!-- Step 4: Design -->
-          <div class="process-step">
-            <div class="step-node-header">
-              <span class="step-node-circle">04</span>
-              <span class="step-code">// VISUAL</span>
-            </div>
-            <h3 class="step-title">DESIGN</h3>
-            <p class="step-desc">
-              Crafting cinematic typography, responsive grid components, micro-interactions, and high-fidelity layouts.
-            </p>
-          </div>
-
-          <!-- Step 5: Build -->
-          <div class="process-step">
-            <div class="step-node-header">
-              <span class="step-node-circle">05</span>
-              <span class="step-code">// EXECUTION</span>
-            </div>
-            <h3 class="step-title">BUILD</h3>
-            <p class="step-desc">
-              Engineered front-end development, API webhooks, n8n automation pipelines, and performance optimization.
-            </p>
-          </div>
-
-          <!-- Step 6: Refine -->
-          <div class="process-step">
-            <div class="step-node-header">
-              <span class="step-node-circle">06</span>
-              <span class="step-code">// SCALE</span>
-            </div>
-            <h3 class="step-title">REFINE</h3>
-            <p class="step-desc">
-              Rigorous cross-device testing, Core Web Vitals validation, analytics instrumentation, and conversion polish.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================================
-         SECTION 14 & 15: AI AUTOMATION SHOWCASE & DEMOS
-         ========================================================================= -->
-    <section class="section bg-card" id="automation">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">AI / SYSTEMS / AUTOMATION</span>
-          <h2 class="section-heading">FROM REPETITIVE TASKS TO SMARTER WORKFLOWS.</h2>
-          <p class="section-desc">
-            Practical AI agents and connected workflows designed to help businesses handle conversations, organize information, and automate repetitive processes.
-          </p>
-        </div>
-
-        <!-- Section 14: Substantial Workflow Diagram -->
-        <div class="workflow-container reveal">
-          <div class="workflow-header-meta">
-            <span class="workflow-badge">SYSTEM ARCHITECTURE // CONNECTED WORKFLOW</span>
-            <span>REST API • WEBHOOKS • AUTONOMOUS TRIAGE</span>
-          </div>
-
-          <div class="workflow-nodes-track">
-            <!-- Node 1: Customer -->
-            <div class="workflow-node">
-              <span class="node-step-tag">01 / TRIGGER</span>
-              <h4 class="node-title">CUSTOMER</h4>
-            </div>
-
-            <span class="workflow-connector">→</span>
-
-            <!-- Node 2: AI Receptionist -->
-            <div class="workflow-node is-active-step">
-              <span class="node-step-tag">02 / INTAKE</span>
-              <h4 class="node-title">AI RECEPTIONIST</h4>
-            </div>
-
-            <span class="workflow-connector">→</span>
-
-            <!-- Node 3: AI Agent -->
-            <div class="workflow-node is-cyan-step">
-              <span class="node-step-tag">03 / COGNITION</span>
-              <h4 class="node-title">AI AGENT</h4>
-            </div>
-
-            <span class="workflow-connector">→</span>
-
-            <!-- Node 4: Decision -->
-            <div class="workflow-node">
-              <span class="node-step-tag">04 / LOGIC</span>
-              <h4 class="node-title">DECISION</h4>
-            </div>
-
-            <span class="workflow-connector">→</span>
-
-            <!-- Node 5: CRM -->
-            <div class="workflow-node is-active-step">
-              <span class="node-step-tag">05 / PERSISTENCE</span>
-              <h4 class="node-title">CRM</h4>
-            </div>
-
-            <span class="workflow-connector">→</span>
-
-            <!-- Node 6: Follow-Up -->
-            <div class="workflow-node">
-              <span class="node-step-tag">06 / ACTION</span>
-              <h4 class="node-title">FOLLOW-UP</h4>
-            </div>
-          </div>
-        </div>
-
-        <!-- Section 15: AI Project Demos (Real YouTube Demonstration Links) -->
-        <div class="ai-demos-grid reveal">
-          <!-- Demo 1: AI Voice Agent (r1W2g3Y0JAk) -->
-          <article class="ai-demo-card">
-            <div
-              class="ai-demo-media"
-              data-video-id="r1W2g3Y0JAk"
-              data-video-title="AI Voice Agent Demonstration"
-              role="button"
-              tabindex="0"
-              aria-label="Play AI Voice Agent demo video"
+        <!-- Projects 02–05 (Verified Names Matching Screenshots) -->
+        <div class="projects-editorial-grid">
+          <!-- 02: Mindful -->
+          <article class="editorial-card editorial-card-paper">
+            <button
+              type="button"
+              class="card-media-trigger"
+              data-video-id="wIqwLIjSB2E"
+              data-video-title="Mindful — Daily Check-In App Showcase"
+              aria-label="Play Mindful Daily Check-In walkthrough"
             >
               <img
-                src="https://i.ytimg.com/vi/r1W2g3Y0JAk/maxresdefault.jpg"
-                alt="AI Voice Agent Demo video preview"
-                loading="lazy"
-                onerror="this.src='https://i.ytimg.com/vi/r1W2g3Y0JAk/hqdefault.jpg';"
+                src="https://i.ytimg.com/vi/wIqwLIjSB2E/maxresdefault.jpg"
+                alt="Mindful Daily Check-In website preview"
+                width="1280"
+                height="720"
               />
-              <div class="play-overlay">
-                <span class="play-button-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </span>
-              </div>
+              <span class="card-play-badge" aria-hidden="true">Watch Demo</span>
+            </button>
+            <div class="card-meta-strip card-meta-paper">
+              <span>02 // SELF-CARE APP</span>
+              <span>WEB DESIGN</span>
             </div>
-            <div class="ai-demo-info">
-              <span class="ai-demo-tag">REAL-TIME VOICE // 24/7</span>
-              <h3 class="ai-demo-title">AI Voice Agent</h3>
-              <p class="ai-demo-desc">
-                Natural conversational voice agent handling incoming inquiries, qualifying leads, and booking appointments into Calendly without human delay.
-              </p>
-              <a
-                href="https://youtu.be/r1W2g3Y0JAk"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-action-link"
-                data-video-id="r1W2g3Y0JAk"
-                data-video-title="AI Voice Agent"
-              >
-                WATCH DEMONSTRATION →
-              </a>
-            </div>
+            <h3 class="card-title card-title-paper">Mindful — Daily Check-In</h3>
+            <p class="card-desc card-desc-paper">
+              Calm product landing page showcasing daily breathwork, reflection check-ins, and clear mobile preview framing.
+            </p>
+            <a
+              href="https://youtu.be/wIqwLIjSB2E"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-action inline-action-paper"
+              data-video-id="wIqwLIjSB2E"
+              data-video-title="Mindful — Daily Check-In App Showcase"
+            >
+              Watch Demo →
+            </a>
           </article>
 
-          <!-- Demo 2: Advanced CRM (4Xgy7b65lpg) -->
-          <article class="ai-demo-card">
-            <div
-              class="ai-demo-media"
-              data-video-id="4Xgy7b65lpg"
-              data-video-title="Advanced CRM Architecture Demonstration"
-              role="button"
-              tabindex="0"
-              aria-label="Play Advanced CRM demo video"
+          <!-- 03: MATRL -->
+          <article class="editorial-card editorial-card-paper">
+            <button
+              type="button"
+              class="card-media-trigger"
+              data-video-id="In9nWHJ5Gxw"
+              data-video-title="MATRL — Modern Material Supply Chain"
+              aria-label="Play MATRL Material Supply Chain walkthrough"
             >
               <img
-                src="https://i.ytimg.com/vi/4Xgy7b65lpg/maxresdefault.jpg"
-                alt="Advanced CRM Architecture video preview"
-                loading="lazy"
-                onerror="this.src='https://i.ytimg.com/vi/4Xgy7b65lpg/hqdefault.jpg';"
+                src="https://i.ytimg.com/vi/In9nWHJ5Gxw/maxresdefault.jpg"
+                alt="MATRL Modern Material Supply Chain website preview"
+                width="1280"
+                height="720"
               />
-              <div class="play-overlay">
-                <span class="play-button-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </span>
-              </div>
+              <span class="card-play-badge" aria-hidden="true">Watch Demo</span>
+            </button>
+            <div class="card-meta-strip card-meta-paper">
+              <span>03 // INDUSTRIAL B2B</span>
+              <span>WEB DESIGN</span>
             </div>
-            <div class="ai-demo-info">
-              <span class="ai-demo-tag">DATA PIPELINES // AUTOMATION</span>
-              <h3 class="ai-demo-title">Advanced CRM Architecture</h3>
-              <p class="ai-demo-desc">
-                Centralized CRM system connecting marketing leads, customer conversation logs, pipeline stages, and automatic follow-up reminders.
-              </p>
-              <a
-                href="https://youtu.be/4Xgy7b65lpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-action-link"
-                data-video-id="4Xgy7b65lpg"
-                data-video-title="Advanced CRM"
-              >
-                WATCH DEMONSTRATION →
-              </a>
-            </div>
+            <h3 class="card-title card-title-paper">MATRL — Material Supply Chain</h3>
+            <p class="card-desc card-desc-paper">
+              Structural steel and concrete logistics interface engineered for transparent quoting, active site metrics, and rapid B2B ordering.
+            </p>
+            <a
+              href="https://youtu.be/In9nWHJ5Gxw"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-action inline-action-paper"
+              data-video-id="In9nWHJ5Gxw"
+              data-video-title="MATRL — Modern Material Supply Chain"
+            >
+              Watch Demo →
+            </a>
           </article>
 
-          <!-- Demo 3: AI Receptionist (6DBikSIOahQ) -->
-          <article class="ai-demo-card">
-            <div
-              class="ai-demo-media"
-              data-video-id="6DBikSIOahQ"
-              data-video-title="AI Receptionist Demonstration"
-              role="button"
-              tabindex="0"
-              aria-label="Play AI Receptionist demo video"
+          <!-- 04: Swarnim Dental -->
+          <article class="editorial-card editorial-card-paper">
+            <button
+              type="button"
+              class="card-media-trigger"
+              data-video-id="USwXixnEe1k"
+              data-video-title="Swarnim — Dental Clinic & Appointment Booking"
+              aria-label="Play Swarnim Dental Clinic walkthrough"
             >
               <img
-                src="https://i.ytimg.com/vi/6DBikSIOahQ/maxresdefault.jpg"
-                alt="AI Receptionist Demo video preview"
-                loading="lazy"
-                onerror="this.src='https://i.ytimg.com/vi/6DBikSIOahQ/hqdefault.jpg';"
+                src="https://i.ytimg.com/vi/USwXixnEe1k/maxresdefault.jpg"
+                alt="Swarnim Dental Clinic booking website preview"
+                width="1280"
+                height="720"
               />
-              <div class="play-overlay">
-                <span class="play-button-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </span>
-              </div>
+              <span class="card-play-badge" aria-hidden="true">Watch Demo</span>
+            </button>
+            <div class="card-meta-strip card-meta-paper">
+              <span>04 // DENTAL / BOOKING</span>
+              <span>WEB DESIGN</span>
             </div>
-            <div class="ai-demo-info">
-              <span class="ai-demo-tag">FRONT-DESK TRIAGE // AUTOMATED</span>
-              <h3 class="ai-demo-title">AI Receptionist</h3>
-              <p class="ai-demo-desc">
-                Smart front-desk conversational model providing instant greeting, query resolution, structured customer data capture, and intelligent routing.
-              </p>
-              <a
-                href="https://youtu.be/6DBikSIOahQ"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-action-link"
-                data-video-id="6DBikSIOahQ"
-                data-video-title="AI Receptionist"
-              >
-                WATCH DEMONSTRATION →
-              </a>
+            <h3 class="card-title card-title-paper">Swarnim — Dental Clinic &amp; Booking</h3>
+            <p class="card-desc card-desc-paper">
+              Patient intake experience pairing tactile editorial photography with an integrated multi-field appointment scheduler.
+            </p>
+            <a
+              href="https://youtu.be/USwXixnEe1k"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-action inline-action-paper"
+              data-video-id="USwXixnEe1k"
+              data-video-title="Swarnim — Dental Clinic & Appointment Booking"
+            >
+              Watch Demo →
+            </a>
+          </article>
+
+          <!-- 05: YUNA -->
+          <article class="editorial-card editorial-card-paper">
+            <button
+              type="button"
+              class="card-media-trigger"
+              data-video-id="wR4eg1iAATs"
+              data-video-title="YUNA — Autonomous Sales Agent Platform"
+              aria-label="Play YUNA Autonomous Sales Platform walkthrough"
+            >
+              <img
+                src="https://i.ytimg.com/vi/wR4eg1iAATs/maxresdefault.jpg"
+                alt="YUNA Autonomous Sales Platform website preview"
+                width="1280"
+                height="720"
+              />
+              <span class="card-play-badge" aria-hidden="true">Watch Demo</span>
+            </button>
+            <div class="card-meta-strip card-meta-paper">
+              <span>05 // AI SAAS / PLATFORM</span>
+              <span>WEB DESIGN</span>
             </div>
+            <h3 class="card-title card-title-paper">YUNA — Autonomous Sales Platform</h3>
+            <p class="card-desc card-desc-paper">
+              High-contrast SaaS flagship pairing kinetic display typography with a live revenue and agent analytics interface.
+            </p>
+            <a
+              href="https://youtu.be/wR4eg1iAATs"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-action inline-action-paper"
+              data-video-id="wR4eg1iAATs"
+              data-video-title="YUNA — Autonomous Sales Agent Platform"
+            >
+              Watch Demo →
+            </a>
           </article>
         </div>
       </div>
     </section>
 
     <!-- =========================================================================
-         SECTION 16: SERVICES SECTION
+         SECTION 02: SCROLL-DRIVEN UNIFIED STACK — CARBON (#090A0D)
+         (Top-to-Bottom Layer Order 01 -> 02 -> 03 Aligned Across Both Columns)
          ========================================================================= -->
-    <section class="section bg-primary" id="services">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-label">COMMERCIAL SERVICES</span>
-          <h2 class="section-heading">WHAT I CAN HELP YOU BUILD.</h2>
-          <p class="section-desc">
-            Direct, high-impact offerings designed to give ambitious brands an unfair advantage across web, media, and autonomous operations.
-          </p>
-        </div>
+    <section class="stack-narrative" id="stack" aria-label="How the three disciplines connect">
+      <div class="stack-pin-stage" id="stackPinStage">
+        <div class="shell stack-grid">
+          <div class="stack-story-col">
+            <span class="eyebrow">02 / THE UNIFIED STACK</span>
+            <h2 class="section-title">Three disciplines. One <em>growth</em> engine.</h2>
 
-        <div class="services-list reveal">
-          <!-- Service Row 1 -->
-          <div class="service-row" onclick="window.location.href='#work'">
-            <span class="service-num">01 / WEB</span>
-            <h3 class="service-name">WEBSITE DESIGN</h3>
-            <p class="service-details">
-              Modern, responsive websites built around clear communication, strong visuals, and usability. Fast loading, accessible, and structured for conversion.
-            </p>
-            <span class="service-arrow">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </span>
-          </div>
-
-          <!-- Service Row 2 -->
-          <div class="service-row" onclick="window.location.href='#ugc'">
-            <span class="service-num">02 / CONTENT</span>
-            <h3 class="service-name">UGC & PRODUCT CONTENT</h3>
-            <p class="service-details">
-              Short-form product videos and creative assets designed for social platforms. Engineered for engagement, retention, and paid advertising performance.
-            </p>
-            <span class="service-arrow">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </span>
-          </div>
-
-          <!-- Service Row 3 -->
-          <div class="service-row" onclick="window.location.href='#automation'">
-            <span class="service-num">03 / AI</span>
-            <h3 class="service-name">AI AUTOMATION</h3>
-            <p class="service-details">
-              Voice agents, workflow automation, and connected business systems. Practical tools that handle inquiries, route data, and work 24/7.
-            </p>
-            <span class="service-arrow">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================================
-         SECTION 17: ABOUT SECTION
-         ========================================================================= -->
-    <section class="section bg-card" id="about">
-      <div class="container">
-        <div class="about-grid">
-          <!-- Portrait Frame (Left Column) -->
-          <div class="about-portrait-wrap reveal">
-            <span class="about-corner-accent tl"></span>
-            <span class="about-corner-accent br"></span>
-            <div class="about-portrait-frame">
-              <img
-                src="assets/profile-clean.png"
-                alt="Abdullah — Digital Creative and Technologist"
-                onerror="this.src='assets/profile.png';"
-                loading="lazy"
-                width="380"
-                height="380"
-              />
-            </div>
-          </div>
-
-          <!-- Bio & Core Tenets (Right Column) -->
-          <div class="about-content reveal">
-            <span class="section-label">A LITTLE ABOUT ME</span>
-            <h2 class="section-heading" style="margin-bottom: 24px;">DESIGN. BUILD. AUTOMATE.</h2>
-
-            <p class="about-lead">
-              I'm Abdullah — a young digital creative working across website design, product content, and practical AI automation.
-            </p>
-
-            <p class="about-body">
-              I enjoy combining design, technology, and problem-solving to create digital experiences that are useful, clear, and visually engaging. Rather than relying on superficial trends, I focus on clean typography, intuitive user interactions, and robust automated workflows that solve real bottlenecks.
-            </p>
-
-            <div class="about-badges-grid">
-              <div class="about-badge-item">
-                <span class="badge-label">CORE DISCIPLINES</span>
-                <span class="badge-value">Web Design • UGC • AI Automation</span>
+            <div class="stack-chapters" id="stackChapters">
+              <div class="stack-chapter is-active" data-chapter="0">
+                <div class="chapter-num">LAYER 01 // ATTENTION</div>
+                <h3>Scroll-stopping 9:16 product films.</h3>
+                <p>Macro texture, deliberate lighting, and 3-second visual hooks engineered for Reels, TikTok, and YouTube Shorts.</p>
               </div>
-              <div class="about-badge-item">
-                <span class="badge-label">AVAILABILITY</span>
-                <span class="badge-value">Accepting Selective Client Projects</span>
+              <div class="stack-chapter" data-chapter="1">
+                <div class="chapter-num">LAYER 02 // CONVERSION</div>
+                <h3>High-clarity websites that close trust.</h3>
+                <p>Responsive web architecture with sharp visual hierarchy, interactive product proof, and zero-friction booking.</p>
               </div>
-              <div class="about-badge-item">
-                <span class="badge-label">ENGAGEMENT MODEL</span>
-                <span class="badge-value">Project-Based & Retainers</span>
-              </div>
-              <div class="about-badge-item">
-                <span class="badge-label">LOCATION & REACH</span>
-                <span class="badge-value">Worldwide (Remote)</span>
+              <div class="stack-chapter" data-chapter="2">
+                <div class="chapter-num">LAYER 03 // CAPTURE</div>
+                <h3>24/7 AI receptionists &amp; n8n workflows.</h3>
+                <p>Every inbound inquiry is answered, qualified, logged to your CRM, and booked onto Calendly automatically.</p>
               </div>
             </div>
 
-            <div>
-              <a href="https://calendly.com/info-abdullah1027/30min" target="_blank" rel="noopener noreferrer" class="btn btn-outline-green">
-                SCHEDULE A 30-MIN INTRO →
-              </a>
+            <div class="stack-progress-bar" aria-hidden="true">
+              <span class="stack-progress-fill" id="stackProgressFill"></span>
+            </div>
+          </div>
+
+          <div class="stack-layers-stage" id="stackLayersStage">
+            <div class="layer-plate layer-plate-top" data-layer="0">
+              <div class="plate-head">
+                <span class="mono-meta">LAYER 01 // ATTENTION</span>
+                <span class="plate-status">9:16 HOOK</span>
+              </div>
+              <div class="plate-body">
+                <div class="plate-title">11 Product Films &amp; Ads</div>
+                <div class="plate-code">3S HOOK → MACRO DETAIL → RETENTION</div>
+              </div>
+            </div>
+
+            <div class="layer-plate layer-plate-mid" data-layer="1">
+              <div class="plate-head">
+                <span class="mono-meta">LAYER 02 // CONVERSION</span>
+                <span class="plate-status">WEB FLAGSHIP</span>
+              </div>
+              <div class="plate-body">
+                <div class="plate-title">Design System &amp; Frontend</div>
+                <div class="plate-code">HIERARCHY → INTERACTION → BOOKING</div>
+              </div>
+            </div>
+
+            <div class="layer-plate layer-plate-bot" data-layer="2">
+              <div class="plate-head">
+                <span class="mono-meta">LAYER 03 // CAPTURE</span>
+                <span class="plate-status">24/7 ACTIVE</span>
+              </div>
+              <div class="plate-body">
+                <div class="plate-title">Voice Agent + n8n CRM</div>
+                <div class="plate-code">WEBHOOK → LLM TRIAGE → CALENDLY</div>
+              </div>
             </div>
           </div>
         </div>
@@ -1437,189 +674,602 @@
     </section>
 
     <!-- =========================================================================
-         SECTION 17B: CREDENTIALS & CERTIFICATIONS
+         SECTION 03: UGC & PRODUCT CONTENT — ELEVATED OBSIDIAN (#12141B)
          ========================================================================= -->
-    <section class="section bg-primary" id="certificates" aria-label="Credentials and Certifications">
-      <div class="container">
-        <!-- Section Header -->
-        <div class="section-header reveal">
-          <span class="section-label">CREDENTIALS / CERTIFICATIONS</span>
-          <h2 class="section-heading">
-            LEARNING. BUILDING. <span class="neon-highlight">GROWING.</span>
-          </h2>
-          <p class="section-desc">
-            A selection of certifications representing my learning, skills, and commitment to continuous improvement.
-          </p>
+    <section class="section section-elevated" id="ugc">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">03 / UGC &amp; PRODUCT FILMS</span>
+            <h2 class="section-title">Made for the <em>vertical</em> feed.</h2>
+          </div>
+
+          <div class="ugc-controls-bar">
+            <div class="segmented-control ugc-filter-bar" role="tablist" aria-label="Filter UGC reels by category">
+              <span class="segmented-pill" id="ugcFilterPill" aria-hidden="true"></span>
+              <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-ugc-filter="all">All (11)</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-ugc-filter="hair">Hair Care</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-ugc-filter="watch">Watches</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-ugc-filter="fragrance">Fragrance</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-ugc-filter="ad">Ads &amp; Skin</button>
+            </div>
+          </div>
         </div>
 
-        <!-- 2-Column Certificate Layout -->
-        <div class="certificates-grid">
-          <!-- Certificate Card 1: Simplilearn n8n AI Agent Builder -->
-          <article class="cert-card reveal cert-card-stagger-1" id="cert-card-n8n">
-            <div class="cert-preview-frame"
-                 role="button"
-                 tabindex="0"
-                 aria-haspopup="dialog"
-                 aria-label="View full certificate: n8n Course: No Code AI Agent Builder issued by Simplilearn SkillUp"
-                 data-cert-img="assets/cert-n8n.png"
-                 data-cert-title="n8n Course: No Code AI Agent Builder"
-                 data-cert-issuer="SIMPLILEARN SKILLUP"
-                 data-cert-id="Certificate Code: 10374457"
-                 data-cert-date="Issued: 21st June 2026"
-                 data-cert-signatory="Krishna Kumar, CEO Simplilearn">
-              
-              <div class="cert-image-wrapper">
-                <img src="assets/cert-n8n.png"
-                     alt="Official Certificate of Completion: n8n Course: No Code AI Agent Builder awarded to Abdullah Razzaq by Simplilearn SkillUp"
-                     class="cert-image"
-                     loading="lazy"
-                     width="1200"
-                     height="900" />
-              </div>
-
-              <!-- Refined Hover Overlay -->
-              <div class="cert-hover-overlay" aria-hidden="true">
-                <span class="cert-expand-pill">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  <span>VIEW FULL CREDENTIAL</span>
+        <div class="ugc-deck-wrapper">
+          <div class="ugc-deck" id="ugcDeck" role="region" aria-label="11 short-form UGC product reels">
+            <!-- 1. Hair Oil 1 -->
+            <button type="button" class="reel-card" data-category="hair" data-video-id="7E-zWxOlALw" data-video-title="Hair Oil — Application & Texture Reel" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/7E-zWxOlALw/maxresdefault.jpg" alt="Hair Oil application reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
                 </span>
               </div>
+              <div class="reel-meta">
+                <span class="reel-cat">HAIR OIL · 01</span>
+                <span class="reel-title">Application &amp; Texture Reel</span>
+              </div>
+            </button>
 
-              <!-- Top Status Badge -->
-              <div class="cert-status-badge">
-                <span class="status-dot"></span>
-                <span>VERIFIED CREDENTIAL</span>
+            <!-- 2. Hair Oil 2 -->
+            <button type="button" class="reel-card" data-category="hair" data-video-id="nNY83tZYHNg" data-video-title="Hair Oil — Scalp Routine & Benefits" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/nNY83tZYHNg/maxresdefault.jpg" alt="Hair Oil scalp routine reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">HAIR OIL · 02</span>
+                <span class="reel-title">Scalp Routine &amp; Benefits</span>
+              </div>
+            </button>
+
+            <!-- 3. Hair Oil 3 -->
+            <button type="button" class="reel-card" data-category="hair" data-video-id="vS-BWQJIKIQ" data-video-title="Hair Oil — Macro Dropper & Purity" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/vS-BWQJIKIQ/maxresdefault.jpg" alt="Hair Oil macro dropper reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">HAIR OIL · 03</span>
+                <span class="reel-title">Macro Dropper &amp; Purity</span>
+              </div>
+            </button>
+
+            <!-- 4. Skincare -->
+            <button type="button" class="reel-card" data-category="ad" data-video-id="uk0Egv4TspY" data-video-title="Skincare — Daily Glow & Texture" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/uk0Egv4TspY/maxresdefault.jpg" alt="Skincare daily glow reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">SKINCARE · 04</span>
+                <span class="reel-title">Daily Glow &amp; Texture</span>
+              </div>
+            </button>
+
+            <!-- 5. Watch 1 -->
+            <button type="button" class="reel-card" data-category="watch" data-video-id="XOl3vkg-HM8" data-video-title="Timepiece — Macro Dial & Craftsmanship" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/XOl3vkg-HM8/maxresdefault.jpg" alt="Watch macro dial reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">TIMEPIECE · 05</span>
+                <span class="reel-title">Macro Dial &amp; Craftsmanship</span>
+              </div>
+            </button>
+
+            <!-- 6. Watch 2 -->
+            <button type="button" class="reel-card" data-category="watch" data-video-id="NwsMC_wqVPM" data-video-title="Watch — Dynamic Wrist Roll Reel" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/NwsMC_wqVPM/maxresdefault.jpg" alt="Watch dynamic wrist roll reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">TIMEPIECE · 06</span>
+                <span class="reel-title">Dynamic Wrist Roll Reel</span>
+              </div>
+            </button>
+
+            <!-- 7. Watch 3 -->
+            <button type="button" class="reel-card" data-category="watch" data-video-id="4ZG2_j5i7nk" data-video-title="Timepiece — Studio Precision Lighting" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/4ZG2_j5i7nk/maxresdefault.jpg" alt="Watch studio lighting reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">TIMEPIECE · 07</span>
+                <span class="reel-title">Studio Precision Lighting</span>
+              </div>
+            </button>
+
+            <!-- 8. Fragrance 1 -->
+            <button type="button" class="reel-card" data-category="fragrance" data-video-id="UWed2OYzINY" data-video-title="Perfume — Bottle Silhouette & Notes" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/UWed2OYzINY/maxresdefault.jpg" alt="Perfume bottle silhouette reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">FRAGRANCE · 08</span>
+                <span class="reel-title">Bottle Silhouette &amp; Notes</span>
+              </div>
+            </button>
+
+            <!-- 9. Fragrance 2 -->
+            <button type="button" class="reel-card" data-category="fragrance" data-video-id="5fAPOmSdLy0" data-video-title="Fragrance — Atomizer Mist & Aesthetics" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/5fAPOmSdLy0/maxresdefault.jpg" alt="Fragrance atomizer mist reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">FRAGRANCE · 09</span>
+                <span class="reel-title">Atomizer Mist &amp; Aesthetics</span>
+              </div>
+            </button>
+
+            <!-- 10. Product Ad 1 -->
+            <button type="button" class="reel-card" data-category="ad" data-video-id="osmQ1uB2PzE" data-video-title="Product Ad — High-Impact Motion Hook" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/osmQ1uB2PzE/maxresdefault.jpg" alt="Product ad motion hook reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">PRODUCT AD · 10</span>
+                <span class="reel-title">High-Impact Motion Hook</span>
+              </div>
+            </button>
+
+            <!-- 11. Product Ad 2 -->
+            <button type="button" class="reel-card" data-category="ad" data-video-id="cH_I_RODHzE" data-video-title="Product Ad — Minimal Commercial Film" data-portrait="true">
+              <div class="reel-media">
+                <img src="https://i.ytimg.com/vi/cH_I_RODHzE/maxresdefault.jpg" alt="Product ad minimal commercial reel" />
+                <span class="reel-scrim" aria-hidden="true"></span>
+                <span class="reel-play-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4" /></svg>
+                </span>
+              </div>
+              <div class="reel-meta">
+                <span class="reel-cat">PRODUCT AD · 11</span>
+                <span class="reel-title">Minimal Commercial Film</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="deck-footer">
+            <span class="mono-meta" id="ugcCountLabel">11 SHORT-FORM FILMS // SELECT ANY REEL TO WATCH IN 9:16</span>
+            <div class="deck-arrows">
+              <button type="button" class="deck-arrow-btn" id="ugcDeckPrev" aria-label="Scroll reels left">←</button>
+              <button type="button" class="deck-arrow-btn" id="ugcDeckNext" aria-label="Scroll reels right">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 04: AI SYSTEMS — CARBON (#090A0D) WITH STAGESHOW CONSOLE CARDS
+         ========================================================================= -->
+    <section class="section section-dark" id="systems">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">04 / AI SYSTEMS &amp; AUTOMATION</span>
+            <h2 class="section-title">Practical agents that run <em>around the clock.</em></h2>
+          </div>
+          <p class="section-intro">
+            Voice receptionists, connected CRM pipelines, and n8n automations engineered to capture inquiries and eliminate manual bottlenecks.
+          </p>
+        </div>
+
+        <div class="topology-surface">
+          <div class="topology-rail" role="tablist" aria-label="Automation pipeline nodes">
+            <button type="button" class="topo-node is-active" role="tab" aria-selected="true" data-node="0">
+              <span class="topo-step">01</span>
+              <span class="topo-name">Customer</span>
+            </button>
+            <button type="button" class="topo-node" role="tab" aria-selected="false" data-node="1">
+              <span class="topo-step">02</span>
+              <span class="topo-name">AI Receptionist</span>
+            </button>
+            <button type="button" class="topo-node" role="tab" aria-selected="false" data-node="2">
+              <span class="topo-step">03</span>
+              <span class="topo-name">AI Agent</span>
+            </button>
+            <button type="button" class="topo-node" role="tab" aria-selected="false" data-node="3">
+              <span class="topo-step">04</span>
+              <span class="topo-name">Decision</span>
+            </button>
+            <button type="button" class="topo-node" role="tab" aria-selected="false" data-node="4">
+              <span class="topo-step">05</span>
+              <span class="topo-name">CRM</span>
+            </button>
+            <button type="button" class="topo-node" role="tab" aria-selected="false" data-node="5">
+              <span class="topo-step">06</span>
+              <span class="topo-name">Follow-Up</span>
+            </button>
+          </div>
+
+          <div class="topology-readout" id="topoReadout" role="tabpanel">
+            <div class="topo-readout-left">
+              <span class="mono-meta" id="topoTag">STAGE 01 // TRIGGER</span>
+              <h3 class="topo-heading" id="topoTitle">Inbound Customer Touchpoint</h3>
+              <p class="topo-desc" id="topoDesc">
+                Calls, website forms, or social DMs enter a unified webhook endpoint with zero dropped inquiries—even after business hours.
+              </p>
+            </div>
+            <div class="topo-readout-spec">
+              <div class="topo-spec-item">
+                <span class="mono-meta">PROTOCOL</span>
+                <span id="topoProtocol">REST Webhook / Voice SIP</span>
+              </div>
+              <div class="topo-spec-item">
+                <span class="mono-meta">OUTPUT</span>
+                <span id="topoOutput">Structured Lead Payload</span>
               </div>
             </div>
+          </div>
+        </div>
 
-            <!-- Card Metadata & Details -->
-            <div class="cert-details">
-              <div class="cert-meta-row">
-                <span class="cert-issuer">SIMPLILEARN SKILLUP</span>
-                <span class="cert-date">JUNE 2026</span>
+        <!-- 3 AI Video Demos (Stageshow Miniature Consoles + Real Video Walkthroughs) -->
+        <div class="ai-demos-row">
+          <!-- AI Demo 1: AI Voice Agent -->
+          <article class="editorial-card">
+            <button type="button" class="ai-stage-card" data-video-id="r1W2g3Y0JAk" data-video-title="AI Voice Agent — Live Demonstration" aria-label="Watch AI Voice Agent video demo">
+              <div class="ai-stage-top">
+                <span class="mono-meta">VOICE STREAM // 24/7</span>
+                <span class="ai-stage-pill">CALENDLY SYNC</span>
               </div>
-
-              <h3 class="cert-title">
-                n8n Course: No Code AI Agent Builder
-              </h3>
-
-              <p class="cert-summary">
-                Hands-on mastery in building autonomous AI agent workflows, webhook integrations, connected tools, and automated business processes without writing repetitive code.
-              </p>
-
-              <div class="cert-credentials-table">
-                <div class="cert-cred-row">
-                  <span class="cred-label">RECIPIENT:</span>
-                  <span class="cred-val">Abdullah Razzaq</span>
-                </div>
-                <div class="cert-cred-row">
-                  <span class="cred-label">CREDENTIAL CODE:</span>
-                  <span class="cred-val mono-highlight">10374457</span>
-                </div>
-                <div class="cert-cred-row">
-                  <span class="cred-label">SIGNATORY:</span>
-                  <span class="cred-val">Krishna Kumar (CEO, Simplilearn)</span>
-                </div>
+              <div class="ai-stage-bars" aria-hidden="true">
+                <span style="height: 22%"></span><span style="height: 62%"></span><span style="height: 85%"></span>
+                <span style="height: 44%"></span><span style="height: 92%"></span><span style="height: 55%"></span>
+                <span style="height: 76%"></span><span style="height: 36%"></span><span style="height: 68%"></span>
+                <span style="height: 30%"></span>
               </div>
+              <div class="ai-stage-log">
+                <span>“Available tomorrow 14:00 — booking confirmed.”</span>
+              </div>
+              <span class="card-play-badge">Watch Demo</span>
+            </button>
+            <div class="card-meta-strip">
+              <span>VOICE // INBOUND</span>
+              <span>REAL-TIME</span>
+            </div>
+            <h3 class="card-title">AI Voice Agent</h3>
+            <p class="card-desc">
+              Conversational phone agent handling inbound calls, qualifying service scope, and writing confirmed appointments straight into Calendly.
+            </p>
+            <a href="https://youtu.be/r1W2g3Y0JAk" target="_blank" rel="noopener noreferrer" class="inline-action" data-video-id="r1W2g3Y0JAk" data-video-title="AI Voice Agent — Live Demonstration">
+              Watch Demonstration →
+            </a>
+          </article>
 
-              <div class="cert-footer-action">
-                <button type="button"
-                        class="btn btn-cert-view"
-                        aria-label="Inspect Simplilearn n8n Certificate"
-                        data-cert-target="cert-card-n8n">
-                  <span>INSPECT CERTIFICATE</span>
-                  <span class="btn-arrow">↗</span>
+          <!-- AI Demo 2: Advanced CRM Architecture (Clean Real Dashboard Preview) -->
+          <article class="editorial-card">
+            <button type="button" class="card-media-trigger" data-video-id="4Xgy7b65lpg" data-video-title="Advanced CRM Architecture — Demonstration" aria-label="Play Advanced CRM Architecture demo">
+              <img src="https://i.ytimg.com/vi/4Xgy7b65lpg/maxresdefault.jpg" alt="Advanced CRM Architecture dashboard preview" width="1280" height="720" />
+              <span class="card-play-badge" aria-hidden="true">Watch Demo</span>
+            </button>
+            <div class="card-meta-strip">
+              <span>DATA PIPELINE</span>
+              <span>MULTI-CHANNEL CRM</span>
+            </div>
+            <h3 class="card-title">Advanced CRM Architecture</h3>
+            <p class="card-desc">
+              Centralized client workspace uniting deal stages, project files, invoice records, and automated follow-up reminders.
+            </p>
+            <a href="https://youtu.be/4Xgy7b65lpg" target="_blank" rel="noopener noreferrer" class="inline-action" data-video-id="4Xgy7b65lpg" data-video-title="Advanced CRM Architecture — Demonstration">
+              Watch Demonstration →
+            </a>
+          </article>
+
+          <!-- AI Demo 3: AI Receptionist -->
+          <article class="editorial-card">
+            <button type="button" class="ai-stage-card" data-video-id="6DBikSIOahQ" data-video-title="AI Receptionist — Front-Desk Triage Demo" aria-label="Watch AI Receptionist video demo">
+              <div class="ai-stage-top">
+                <span class="mono-meta">FRONT-DESK TRIAGE</span>
+                <span class="ai-stage-pill ai-stage-pill-cyan">N8N ROUTER</span>
+              </div>
+              <div class="ai-triage-rows" aria-hidden="true">
+                <div class="triage-row"><span>CALLER INTENT</span><strong>Consultation</strong></div>
+                <div class="triage-row"><span>CRM STATUS</span><strong>Synced</strong></div>
+                <div class="triage-row"><span>NEXT ROUTE</span><strong>Specialist Desk</strong></div>
+              </div>
+              <span class="card-play-badge">Watch Demo</span>
+            </button>
+            <div class="card-meta-strip">
+              <span>TRIAGE // ROUTING</span>
+              <span>N8N AGENT</span>
+            </div>
+            <h3 class="card-title">AI Receptionist</h3>
+            <p class="card-desc">
+              Automated front-desk assistant delivering instant greeting, FAQ resolution, structured intake capture, and priority routing.
+            </p>
+            <a href="https://youtu.be/6DBikSIOahQ" target="_blank" rel="noopener noreferrer" class="inline-action" data-video-id="6DBikSIOahQ" data-video-title="AI Receptionist — Front-Desk Triage Demo">
+              Watch Demonstration →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 05: ARCHITECTURAL BLUEPRINT & PROCESS — WARM PAPER (#F2EFE9)
+         (Real Client Delivery & Conversion Specs — Zero CSS/Code Leak)
+         ========================================================================= -->
+    <section class="section section-paper" id="architecture">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow eyebrow-paper">05 / DELIVERY ARCHITECTURE &amp; PROCESS</span>
+            <h2 class="section-title section-title-paper">Measured precision <em>before</em> every build.</h2>
+          </div>
+          <div class="blueprint-head-right">
+            <p class="section-intro section-intro-paper">
+              Every website, commercial reel, and AI workflow follows a disciplined six-phase engineering path—from problem decomposition to production refinement.
+            </p>
+            <button
+              type="button"
+              class="spec-toggle spec-toggle-paper"
+              id="specToggle"
+              aria-pressed="false"
+            >
+              <span class="spec-toggle-dot" aria-hidden="true"></span>
+              <span>Blueprint Grid Overlay</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="blueprint-sheet-card" data-spec-label="SYSTEM BLUEPRINT · AR-DELIVERY-01">
+          <div class="blueprint-title-block">
+            <div class="bp-cell bp-main">
+              <span class="bp-lbl">CLIENT DELIVERY ARCHITECTURE · MONOCHROME SCHEMATIC</span>
+              <div class="bp-h1">Digital Acquisition System</div>
+              <p class="bp-sub">End-to-end delivery blueprint: vertical attention hooks, conversion web surface, and 24/7 AI lead capture.</p>
+            </div>
+            <div class="bp-cell"><span class="bp-lbl">DWG NO.</span><span class="bp-val">AR-SYS-001</span></div>
+            <div class="bp-cell"><span class="bp-lbl">SCOPE</span><span class="bp-val">WEB · UGC · AI</span></div>
+            <div class="bp-cell"><span class="bp-lbl">CALL SLOT</span><span class="bp-val">30 MIN STRATEGY</span></div>
+            <div class="bp-cell"><span class="bp-lbl">UPTIME</span><span class="bp-val">24/7 AUTOMATION</span></div>
+            <div class="bp-cell"><span class="bp-lbl">PHASES</span><span class="bp-val">06-STEP DELIVERY</span></div>
+            <div class="bp-cell"><span class="bp-lbl">MODE</span><span class="bp-val">REMOTE WORLDWIDE</span></div>
+          </div>
+
+          <div class="blueprint-svg-scroll">
+            <svg id="blueprintSvg" viewBox="0 0 1400 540" role="img" aria-label="Apple-style monochrome technical diagram of client acquisition, website conversion, and AI CRM delivery"></svg>
+          </div>
+
+          <div class="blueprint-foot">
+            <span>2026 &nbsp;|&nbsp; ABDULLAH RAZZAQ — CLIENT SYSTEM SPECIFICATION</span>
+            <span><b>AR-SYS-001, MONOCHROME</b> &nbsp;|&nbsp; SHEET 1 OF 1</span>
+          </div>
+        </div>
+
+        <div class="process-paper-grid">
+          <div class="process-phase">
+            <span class="phase-num">01 / DISCOVERY</span>
+            <h3>Problem</h3>
+            <p>Mapping business objectives, customer drop-off points, and operational bottlenecks.</p>
+          </div>
+          <div class="process-phase">
+            <span class="phase-num">02 / ANALYSIS</span>
+            <h3>Research</h3>
+            <p>Studying market positioning, audience intent, and 3-second visual retention hooks.</p>
+          </div>
+          <div class="process-phase">
+            <span class="phase-num">03 / BLUEPRINT</span>
+            <h3>Strategy</h3>
+            <p>Structuring page hierarchy, offer clarity, webhook routing, and calendar booking flows.</p>
+          </div>
+          <div class="process-phase">
+            <span class="phase-num">04 / VISUAL</span>
+            <h3>Design</h3>
+            <p>Crafting typographic scale, tactile interface states, and product-first framing.</p>
+          </div>
+          <div class="process-phase">
+            <span class="phase-num">05 / EXECUTION</span>
+            <h3>Build</h3>
+            <p>Shipping responsive front-ends, n8n pipelines, voice agents, and CRM integrations.</p>
+          </div>
+          <div class="process-phase">
+            <span class="phase-num">06 / SCALE</span>
+            <h3>Refine</h3>
+            <p>Cross-viewport visual auditing, load speed verification, and conversion polish.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 06: ABOUT & PRINCIPLES — CARBON (#090A0D) HARD-EDGE CONTRAST
+         ========================================================================= -->
+    <section class="section section-dark" id="about">
+      <div class="shell">
+        <div class="about-dossier-grid about-dossier-dark">
+          <div class="about-dossier-copy">
+            <span class="eyebrow">06 / ABOUT &amp; PRINCIPLES</span>
+            <h2 class="section-title">Built to look sharp and <em>work hard.</em></h2>
+            <p class="about-lead-dark">
+              I'm Abdullah Razzaq — a digital creative, web designer, and AI automation specialist working across modern websites, product content, and autonomous business workflows.
+            </p>
+            <p class="about-body-dark">
+              Whether a brand needs a focused conversion website, vertical 9:16 product reels, or an AI receptionist handling inbound calls around the clock, every element earns its place through clarity and utility.
+            </p>
+          </div>
+
+          <div class="principles-list principles-dark">
+            <div class="principle-item">
+              <span class="principle-idx">01</span>
+              <div>
+                <h4>Lead with clarity</h4>
+                <p>Design is a tool for understanding — visitors know what you offer in three seconds.</p>
+              </div>
+            </div>
+            <div class="principle-item">
+              <span class="principle-idx">02</span>
+              <div>
+                <h4>Pick the right medium</h4>
+                <p>Sometimes a website, sometimes a 9:16 film, sometimes an AI system — often all three.</p>
+              </div>
+            </div>
+            <div class="principle-item">
+              <span class="principle-idx">03</span>
+              <div>
+                <h4>Sweat the unseen craft</h4>
+                <p>Typography rhythm, press responsiveness, and mobile ergonomics compound into trust.</p>
+              </div>
+            </div>
+            <div class="principle-item">
+              <span class="principle-idx">04</span>
+              <div>
+                <h4>Ship measurable utility</h4>
+                <p>Every asset must communicate, convert visitors, or save operational hours.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 07: VERIFIED CREDENTIALS — WARM PAPER (#F2EFE9)
+         (Deskewed Scan, Unobstructed Seals, Inspect Action Cleanly in Card Footer)
+         ========================================================================= -->
+    <section class="section section-paper" id="credentials">
+      <div class="shell">
+        <div class="credentials-header">
+          <span class="eyebrow eyebrow-paper">07 / VERIFIED CREDENTIALS</span>
+          <h2 class="section-title section-title-paper">Certified across AI automation &amp; <em>digital</em> growth.</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Credential 1 -->
+          <article class="credential-card" id="cert-card-n8n">
+            <button
+              type="button"
+              class="credential-frame-btn"
+              data-cert-img="assets/cert-n8n.png"
+              data-cert-orig="assets/cert-n8n.png"
+              data-cert-title="n8n Course: No Code AI Agent Builder"
+              data-cert-issuer="SIMPLILEARN SKILLUP"
+              data-cert-id="Certificate Code: 10374457"
+              data-cert-date="Issued: 21st June 2026"
+              data-cert-signatory="Krishna Kumar, CEO Simplilearn"
+              aria-label="Inspect Simplilearn n8n AI Agent Builder certificate"
+            >
+              <img
+                src="assets/cert-n8n.png"
+                alt="Official Certificate of Completion: n8n Course: No Code AI Agent Builder awarded to Abdullah Razzaq"
+                width="1200"
+                height="900"
+              />
+            </button>
+
+            <div class="credential-meta">
+              <div class="credential-top">
+                <span>SIMPLILEARN SKILLUP</span>
+                <span>JUNE 2026</span>
+              </div>
+              <h4>n8n Course: No Code AI Agent Builder</h4>
+              <p>Autonomous AI agent workflows, webhook orchestration, connected tools, and end-to-end automation.</p>
+              <dl class="credential-kv">
+                <div><dt>Recipient</dt><dd>Abdullah Razzaq</dd></div>
+                <div><dt>Code</dt><dd>10374457</dd></div>
+                <div><dt>Signatory</dt><dd>Krishna Kumar (CEO, Simplilearn)</dd></div>
+              </dl>
+              <div class="credential-foot-action">
+                <button
+                  type="button"
+                  class="btn btn-ink btn-sm"
+                  data-cert-img="assets/cert-n8n.png"
+                  data-cert-orig="assets/cert-n8n.png"
+                  data-cert-title="n8n Course: No Code AI Agent Builder"
+                  data-cert-issuer="SIMPLILEARN SKILLUP"
+                  data-cert-id="Certificate Code: 10374457"
+                  data-cert-date="Issued: 21st June 2026"
+                  data-cert-signatory="Krishna Kumar, CEO Simplilearn"
+                >
+                  Inspect Full Credential ↗
                 </button>
               </div>
             </div>
           </article>
 
-          <!-- Certificate Card 2: Career Institute Digital Marketing with AI -->
-          <article class="cert-card reveal cert-card-stagger-2" id="cert-card-dm">
-            <div class="cert-preview-frame"
-                 role="button"
-                 tabindex="0"
-                 aria-haspopup="dialog"
-                 aria-label="View full certificate: Digital Marketing with AI issued by Career Institute"
-                 data-cert-img="assets/cert-digital-marketing.jpg"
-                 data-cert-title="Digital Marketing with AI"
-                 data-cert-issuer="CAREER INSTITUTE"
-                 data-cert-id="Verification ID: CIFSD02-SEO04-24-29"
-                 data-cert-date="Issued: 09-08-2025"
-                 data-cert-signatory="Muhammad Adeel Javaid, Founder and Chairman"
-                 data-cert-verify-url="http://www.career.edu.pk">
-              
-              <div class="cert-image-wrapper">
-                <img src="assets/cert-digital-marketing.jpg"
-                     alt="Official Certificate of Achievement: Digital Marketing with AI presented to Abdullah Razzaq by Career Institute"
-                     class="cert-image"
-                     loading="lazy"
-                     width="1200"
-                     height="900" />
+          <!-- Credential 2 (Clean Deskewed Archival Scan, Preserves Original Link) -->
+          <article class="credential-card" id="cert-card-dm">
+            <button
+              type="button"
+              class="credential-frame-btn"
+              data-cert-img="assets/cert-digital-marketing-clean.jpg"
+              data-cert-orig="assets/cert-digital-marketing.jpg"
+              data-cert-title="Digital Marketing with AI"
+              data-cert-issuer="CAREER INSTITUTE"
+              data-cert-id="Verification ID: CIFSD02-SEO04-24-29"
+              data-cert-date="Issued: 09-08-2025"
+              data-cert-signatory="Muhammad Adeel Javaid, Founder and Chairman"
+              aria-label="Inspect Career Institute Digital Marketing with AI certificate"
+            >
+              <img
+                src="assets/cert-digital-marketing-clean.jpg"
+                alt="Official Certificate of Achievement: Digital Marketing with AI presented to Abdullah Razzaq"
+                width="1200"
+                height="900"
+              />
+            </button>
+
+            <div class="credential-meta">
+              <div class="credential-top">
+                <span>CAREER INSTITUTE</span>
+                <span>AUGUST 2025</span>
               </div>
-
-              <!-- Refined Hover Overlay -->
-              <div class="cert-hover-overlay" aria-hidden="true">
-                <span class="cert-expand-pill">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                    <line x1="11" y1="8" x2="11" y2="14"></line>
-                    <line x1="8" y1="11" x2="14" y2="11"></line>
-                  </svg>
-                  <span>VIEW FULL CREDENTIAL</span>
-                </span>
-              </div>
-
-              <!-- Top Status Badge -->
-              <div class="cert-status-badge">
-                <span class="status-dot"></span>
-                <span>VERIFIED CREDENTIAL</span>
-              </div>
-            </div>
-
-            <!-- Card Metadata & Details -->
-            <div class="cert-details">
-              <div class="cert-meta-row">
-                <span class="cert-issuer">CAREER INSTITUTE</span>
-                <span class="cert-date">AUGUST 2025</span>
-              </div>
-
-              <h3 class="cert-title">
-                Digital Marketing with AI
-              </h3>
-
-              <p class="cert-summary">
-                Comprehensive training covering AI-assisted organic search, SEO architecture, audience acquisition, behavioral funnel design, and data-driven marketing strategy.
-              </p>
-
-              <div class="cert-credentials-table">
-                <div class="cert-cred-row">
-                  <span class="cred-label">RECIPIENT:</span>
-                  <span class="cred-val">Abdullah Razzaq</span>
-                </div>
-                <div class="cert-cred-row">
-                  <span class="cred-label">VERIFICATION ID:</span>
-                  <span class="cred-val mono-highlight">CIFSD02-SEO04-24-29</span>
-                </div>
-                <div class="cert-cred-row">
-                  <span class="cred-label">SIGNATORY:</span>
-                  <span class="cred-val">Muhammad Adeel Javaid (Founder &amp; Chairman)</span>
-                </div>
-              </div>
-
-              <div class="cert-footer-action">
-                <button type="button"
-                        class="btn btn-cert-view"
-                        aria-label="Inspect Career Institute Certificate"
-                        data-cert-target="cert-card-dm">
-                  <span>INSPECT CERTIFICATE</span>
-                  <span class="btn-arrow">↗</span>
+              <h4>Digital Marketing with AI</h4>
+              <p>AI-assisted organic search, technical SEO architecture, acquisition funnels, and data-backed growth strategy.</p>
+              <dl class="credential-kv">
+                <div><dt>Recipient</dt><dd>Abdullah Razzaq</dd></div>
+                <div><dt>ID</dt><dd>CIFSD02-SEO04-24-29</dd></div>
+                <div><dt>Signatory</dt><dd>Muhammad Adeel Javaid (Founder &amp; Chairman)</dd></div>
+              </dl>
+              <div class="credential-foot-action">
+                <button
+                  type="button"
+                  class="btn btn-ink btn-sm"
+                  data-cert-img="assets/cert-digital-marketing-clean.jpg"
+                  data-cert-orig="assets/cert-digital-marketing.jpg"
+                  data-cert-title="Digital Marketing with AI"
+                  data-cert-issuer="CAREER INSTITUTE"
+                  data-cert-id="Verification ID: CIFSD02-SEO04-24-29"
+                  data-cert-date="Issued: 09-08-2025"
+                  data-cert-signatory="Muhammad Adeel Javaid, Founder and Chairman"
+                >
+                  Inspect Full Credential ↗
                 </button>
               </div>
             </div>
@@ -1629,118 +1279,104 @@
     </section>
 
     <!-- =========================================================================
-         SECTION 18: FINAL CALL TO ACTION (NEON CONTRAST)
+         SECTION 08: FINAL CTA + FOOTER — CARBON (#090A0D)
          ========================================================================= -->
-    <section class="cta-section" id="contact">
-      <div class="container">
-        <div class="cta-box reveal">
-          <span class="cta-eyebrow">// READY TO BUILD</span>
-          <h2 class="cta-heading">HAVE A PROJECT IN MIND?</h2>
-          <p class="cta-desc">
-            Let's discuss your idea and find a practical way to bring it to life. Whether you need a modern website, high-retention product content, or custom AI automation.
-          </p>
-          <div class="cta-buttons">
-            <a href="https://calendly.com/info-abdullah1027/30min" target="_blank" rel="noopener noreferrer" class="btn btn-cta-main">
-              BOOK A CALL <span class="btn-arrow">→</span>
-            </a>
-            <a href="#work" class="btn btn-cta-ghost">
-              EXPLORE ARCHIVE
-            </a>
-          </div>
+    <section class="section section-cta" id="contact">
+      <div class="shell cta-inner">
+        <span class="eyebrow">08 / INITIATE ENGAGEMENT</span>
+        <h2 class="cta-display">Have a project worth <em>building right?</em></h2>
+        <p class="cta-sub">
+          Book a focused 30-minute strategy call. Whether you need a flagship website, product UGC reels, or an AI workflow that works while you sleep.
+        </p>
+        <div class="cta-action-row">
+          <a
+            href="https://calendly.com/info-abdullah1027/30min"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-volt btn-lg"
+          >
+            <span>Book a 30-Min Strategy Call</span>
+            <svg class="icon-svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#work" class="btn btn-ghost btn-lg">
+            <span>Back to Selected Work</span>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- =========================================================================
-       SECTION 19: FOOTER
-       ========================================================================= -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <span class="footer-title">ABDULLAH</span>
-          <span class="footer-sub">DIGITAL / CREATIVE / AI</span>
-        </div>
-
-        <ul class="footer-links" aria-label="Footer Navigation">
-          <li><a href="#work" class="footer-link">Work</a></li>
-          <li><a href="#capabilities" class="footer-link">Capabilities</a></li>
-          <li><a href="#services" class="footer-link">Services</a></li>
-          <li><a href="#about" class="footer-link">About</a></li>
-          <li><a href="#contact" class="footer-link">Contact</a></li>
-          <li><a href="https://calendly.com/info-abdullah1027/30min" target="_blank" rel="noopener noreferrer" class="footer-link" style="color: var(--neon-primary);">Book a Call ↗</a></li>
-        </ul>
+    <div class="shell footer-inner">
+      <div class="footer-brand-col">
+        <span class="footer-name">Abdullah Razzaq</span>
+        <span class="mono-meta">WEB DESIGN · UGC FILM · AI AUTOMATION</span>
       </div>
 
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#ugc">UGC</a>
+        <a href="#systems">AI Systems</a>
+        <a href="#architecture">Blueprint</a>
+        <a href="#credentials">Credentials</a>
+      </nav>
+
       <div class="footer-bottom">
-        <p>© 2026 Abdullah. All rights reserved.</p>
-        <div class="status-indicator">
-          <span class="status-indicator-dot"></span>
-          <span>SYSTEMS OPERATIONAL // HIGH FIDELITY</span>
-        </div>
+        <span>© 2026 Abdullah Razzaq. All rights reserved.</span>
+        <span>Based in Pakistan · Working Worldwide</span>
       </div>
     </div>
   </footer>
 
-  <!-- =========================================================================
-       SECTION 20: ACCESSIBLE VIDEO MODAL
-       ========================================================================= -->
-  <div class="video-modal" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-container" id="modalContainer">
-      <div class="modal-header">
-        <span class="modal-title" id="modalTitle">PROJECT DEMO</span>
-        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close video player">
-          ✕
+  <!-- VIDEO DEMO MODAL -->
+  <div class="modal-backdrop" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel" id="modalContainer">
+      <div class="modal-bar">
+        <span class="modal-bar-title" id="modalTitle">PROJECT DEMO</span>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close video player">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M3.5 3.5L12.5 12.5M12.5 3.5L3.5 12.5" stroke-linecap="round" />
+          </svg>
         </button>
       </div>
-      <div class="modal-video-frame" id="modalVideoFrame">
-        <!-- YouTube iframe injected on click -->
-      </div>
+      <div class="modal-video-box" id="modalVideoFrame"></div>
     </div>
   </div>
 
-  <!-- =========================================================================
-       SECTION 21: ACCESSIBLE CERTIFICATE LIGHTBOX MODAL
-       ========================================================================= -->
-  <div class="cert-modal" id="certModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
-    <div class="cert-modal-backdrop" id="certModalBackdrop"></div>
-    <div class="cert-modal-container" id="certModalContainer" role="document">
-      <div class="cert-modal-header">
-        <div class="cert-modal-title-group">
-          <span class="cert-modal-issuer-badge" id="certModalIssuer">OFFICIAL CREDENTIAL</span>
-          <h3 class="cert-modal-title" id="certModalTitle">Certificate Preview</h3>
+  <!-- CERTIFICATE LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="certModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+    <div class="modal-panel modal-panel-cert" id="certModalContainer">
+      <div class="modal-bar">
+        <div>
+          <span class="mono-meta" id="certModalIssuer">OFFICIAL CREDENTIAL</span>
+          <h3 class="modal-bar-title" id="certModalTitle">Certificate Preview</h3>
         </div>
-        <div class="cert-modal-header-actions">
-          <a href="#" id="certModalDirectLink" target="_blank" rel="noopener noreferrer" class="cert-modal-btn-action" title="Open full-resolution certificate image">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            <span>Open Original</span>
+        <div class="modal-bar-actions">
+          <a href="#" id="certModalDirectLink" target="_blank" rel="noopener noreferrer" class="modal-ext-link">
+            Open Original ↗
           </a>
-          <button class="modal-close-btn" id="certModalCloseBtn" aria-label="Close certificate lightbox">
-            ✕
+          <button type="button" class="modal-close" id="certModalCloseBtn" aria-label="Close certificate lightbox">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M3.5 3.5L12.5 12.5M12.5 3.5L3.5 12.5" stroke-linecap="round" />
+            </svg>
           </button>
         </div>
       </div>
-      <div class="cert-modal-body">
-        <div class="cert-modal-img-wrap">
-          <img src="" alt="" id="certModalImg" class="cert-modal-image" />
-        </div>
-      </div>
-      <div class="cert-modal-footer">
-        <div class="cert-modal-footer-meta">
-          <span class="cert-modal-meta-item" id="certModalId"></span>
-          <span class="cert-modal-meta-item" id="certModalDate"></span>
-        </div>
-        <div class="cert-modal-meta-item cert-modal-signatory" id="certModalSignatory"></div>
+      <div class="cert-modal-body" id="certModalImgWrap"></div>
+      <div class="cert-modal-meta-bar">
+        <span id="certModalId"></span>
+        <span id="certModalDate"></span>
+        <span id="certModalSignatory"></span>
       </div>
     </div>
   </div>
 
-  <!-- Scripts -->
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

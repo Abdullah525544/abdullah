@@ -373,7 +373,7 @@
     });
   }
 
-  /* ---------- 6. UGC FILTERABLE REEL DECK ---------- */
+  /* ---------- 6. UGC FILTERABLE CURVED REEL CAROUSEL ---------- */
   const ugcFilterBar = document.querySelector('.ugc-filter-bar');
   const ugcFilterPill = document.getElementById('ugcFilterPill');
   const ugcDeck = document.getElementById('ugcDeck');
@@ -383,22 +383,183 @@
 
   if (ugcFilterBar && ugcDeck) {
     const filterBtns = Array.from(ugcFilterBar.querySelectorAll('[data-ugc-filter]'));
-    const reelCards = Array.from(ugcDeck.querySelectorAll('.reel-card'));
+    const baseReelCards = Array.from(ugcDeck.querySelectorAll('.reel-card'));
+    let ringCards = [];
+
+    const PITCH = 196;
+    const AUTO_SPEED = 50; // u per second, right -> left
+    let scrollOffset = 0;
+    let velocity = 0; // extra fling velocity in u/s
+    let isDragging = false;
+    let dragMoved = false;
+    let suppressNextClick = false;
+    let startX = 0;
+    let lastX = 0;
+    let activePointerId = null;
+
+    const clockAnim = document.documentElement.animate(
+      [{ '--ugc-clock': 0 }, { '--ugc-clock': 1 }],
+      { duration: 1e9, iterations: Infinity }
+    );
+    let lastTime = null;
+
+    function buildRoundedQuadPath(pw, yLT, yRT, yRB, yLB, r) {
+      const pts = [
+        { x: 0, y: yLT },
+        { x: pw, y: yRT },
+        { x: pw, y: yRB },
+        { x: 0, y: yLB }
+      ];
+      let d = '';
+      for (let i = 0; i < 4; i++) {
+        const prev = pts[(i + 3) % 4];
+        const curr = pts[i];
+        const next = pts[(i + 1) % 4];
+        const vx1 = curr.x - prev.x;
+        const vy1 = curr.y - prev.y;
+        const len1 = Math.hypot(vx1, vy1) || 1;
+        const vx2 = next.x - curr.x;
+        const vy2 = next.y - curr.y;
+        const len2 = Math.hypot(vx2, vy2) || 1;
+        const ri = Math.min(r, len1 * 0.45, len2 * 0.45);
+        const sx = curr.x - (vx1 / len1) * ri;
+        const sy = curr.y - (vy1 / len1) * ri;
+        const ex = curr.x + (vx2 / len2) * ri;
+        const ey = curr.y + (vy2 / len2) * ri;
+        d += (i === 0 ? `M${sx.toFixed(2)},${sy.toFixed(2)}` : `L${sx.toFixed(2)},${sy.toFixed(2)}`);
+        d += `Q${curr.x.toFixed(2)},${curr.y.toFixed(2)} ${ex.toFixed(2)},${ey.toFixed(2)}`;
+      }
+      return d + 'Z';
+    }
+
+    function renderCarousel() {
+      const W = ugcDeck.clientWidth;
+      const H = ugcDeck.clientHeight;
+      const count = ringCards.length;
+      if (!W || !H || count === 0) return;
+
+      const isMobile = W <= 820;
+      const u = isMobile ? W / 640 : W / 1440;
+      const center = (W / u) / 2;
+      const halfSpan = Math.max(center - 14, 120);
+      const baseYc = (H / u) * 0.52;
+      const totalSpan = count * PITCH;
+      const halfLoop = totalSpan / 2;
+      const cornerRadius = 15 * u;
+
+      for (let i = 0; i < count; i++) {
+        const card = ringCards[i];
+        let t = ((i * PITCH - scrollOffset) % totalSpan + totalSpan) % totalSpan;
+        if (t > halfLoop) t -= totalSpan;
+
+        const normT = t / halfSpan;
+        const x = center + t * (1 + 0.083 * normT * normT);
+        const d = Math.abs(x - center) / halfSpan;
+        const w = 170 + 48 * d * d;
+
+        const xL = x - w / 2;
+        const xR = x + w / 2;
+        const qL = Math.abs(xL - center) / halfSpan;
+        const qR = Math.abs(xR - center) / halfSpan;
+
+        const hL = 280 + 92 * Math.pow(qL, 2.6);
+        const hR = 280 + 92 * Math.pow(qR, 2.6);
+        const yc = baseYc - 12 * d * d;
+
+        const pxL = xL * u;
+        const pw = w * u;
+        const pxR = pxL + pw;
+
+        if (pxR < -60 || pxL > W + 60) {
+          card.style.visibility = 'hidden';
+          card.style.pointerEvents = 'none';
+          continue;
+        }
+
+        const pyLT = (yc - hL / 2) * u;
+        const pyLB = (yc + hL / 2) * u;
+        const pyRT = (yc - hR / 2) * u;
+        const pyRB = (yc + hR / 2) * u;
+
+        const topPx = Math.min(pyLT, pyRT);
+        const boxH = Math.max(pyLB, pyRB) - topPx;
+        const pathStr = buildRoundedQuadPath(
+          pw,
+          pyLT - topPx,
+          pyRT - topPx,
+          pyRB - topPx,
+          pyLB - topPx,
+          cornerRadius
+        );
+
+        card.style.visibility = 'visible';
+        card.style.pointerEvents = 'auto';
+        card.style.width = `${pw.toFixed(2)}px`;
+        card.style.height = `${boxH.toFixed(2)}px`;
+        card.style.transform = `translate3d(${pxL.toFixed(2)}px, ${topPx.toFixed(2)}px, 0)`;
+        card.style.clipPath = `path('${pathStr}')`;
+        card.style.zIndex = String(100 - Math.round(d * 40));
+      }
+    }
+
+    function tickCarousel(rafNow) {
+      const animTime = typeof clockAnim.currentTime === 'number' ? clockAnim.currentTime : null;
+      const now = animTime !== null && animTime > 0 ? animTime : (rafNow || performance.now());
+      if (lastTime === null) lastTime = now;
+      const dt = Math.min(Math.max((now - lastTime) / 1000, 0), 0.05);
+      lastTime = now;
+
+      if (!isDragging) {
+        if (!prefersReduced) {
+          scrollOffset += (AUTO_SPEED + velocity) * dt;
+        } else if (Math.abs(velocity) > 0.5) {
+          scrollOffset += velocity * dt;
+        }
+        // Decay fling velocity ~95% per second
+        velocity *= Math.pow(0.05, dt);
+        if (Math.abs(velocity) < 0.25) velocity = 0;
+      }
+
+      renderCarousel();
+      requestAnimationFrame(tickCarousel);
+    }
 
     function applyUgcFilter(cat, activeBtn) {
-      let visibleCount = 0;
-      reelCards.forEach(function (card) {
+      ugcDeck.querySelectorAll('.reel-card[data-clone="true"]').forEach(function (el) {
+        el.remove();
+      });
+
+      const visibleCards = [];
+      baseReelCards.forEach(function (card) {
         const cardCat = card.getAttribute('data-category');
         const show = cat === 'all' || cardCat === cat;
         card.classList.remove('is-entering');
         card.classList.toggle('is-hidden', !show);
         if (show) {
-          card.style.animationDelay = `${Math.min(visibleCount, 6) * 35}ms`;
+          card.style.animationDelay = `${Math.min(visibleCards.length, 6) * 35}ms`;
           void card.offsetWidth;
           card.classList.add('is-entering');
-          visibleCount++;
+          visibleCards.push(card);
         }
       });
+
+      ringCards = visibleCards.slice();
+      if (visibleCards.length > 0 && visibleCards.length < 10) {
+        let idx = 0;
+        while (ringCards.length < 10) {
+          const clone = visibleCards[idx % visibleCards.length].cloneNode(true);
+          clone.setAttribute('data-clone', 'true');
+          clone.setAttribute('aria-hidden', 'true');
+          clone.setAttribute('tabindex', '-1');
+          ugcDeck.appendChild(clone);
+          ringCards.push(clone);
+          idx++;
+        }
+      }
+
+      scrollOffset = 0;
+      velocity = 0;
+      renderCarousel();
 
       filterBtns.forEach(function (btn) {
         const isCurrent = btn === activeBtn;
@@ -407,11 +568,63 @@
       });
 
       positionPill(ugcFilterBar, ugcFilterPill, activeBtn);
-      ugcDeck.scrollTo({ left: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
       if (ugcCountLabel) {
-        ugcCountLabel.textContent = `${visibleCount} SHORT-FORM FILMS // SELECT ANY REEL TO WATCH IN 9:16`;
+        ugcCountLabel.textContent = `${visibleCards.length} SHORT-FORM FILMS // SELECT ANY REEL TO WATCH IN 9:16`;
       }
     }
+
+    ugcDeck.addEventListener('pointerdown', function (e) {
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      isDragging = true;
+      dragMoved = false;
+      suppressNextClick = false;
+      activePointerId = e.pointerId;
+      startX = e.clientX;
+      lastX = e.clientX;
+      velocity = 0;
+    });
+
+    ugcDeck.addEventListener('pointermove', function (e) {
+      if (!isDragging || e.pointerId !== activePointerId) return;
+      const dx = e.clientX - lastX;
+      const totalDx = Math.abs(e.clientX - startX);
+      if (!dragMoved && totalDx > 6) {
+        dragMoved = true;
+        suppressNextClick = true;
+        ugcDeck.classList.add('is-dragging');
+        try { ugcDeck.setPointerCapture(e.pointerId); } catch (_) {}
+      }
+      if (dragMoved) {
+        const W = ugcDeck.clientWidth || 1440;
+        const u = W <= 820 ? W / 640 : W / 1440;
+        const du = -dx / u;
+        scrollOffset += du;
+        // Instantaneous velocity estimate in u/s (~60fps frame)
+        velocity = velocity * 0.4 + (du * 60) * 0.6;
+        renderCarousel();
+      }
+      lastX = e.clientX;
+    });
+
+    function endDrag(e) {
+      if (!isDragging || e.pointerId !== activePointerId) return;
+      isDragging = false;
+      ugcDeck.classList.remove('is-dragging');
+      if (dragMoved) {
+        try { ugcDeck.releasePointerCapture(e.pointerId); } catch (_) {}
+      }
+      activePointerId = null;
+    }
+
+    ugcDeck.addEventListener('pointerup', endDrag);
+    ugcDeck.addEventListener('pointercancel', endDrag);
+    ugcDeck.addEventListener('click', function (e) {
+      if (suppressNextClick) {
+        e.preventDefault();
+        e.stopPropagation();
+        suppressNextClick = false;
+      }
+    }, true);
 
     filterBtns.forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -419,21 +632,34 @@
       });
     });
 
-    const initialFilter = filterBtns.find(function (b) { return b.classList.contains('is-active'); });
-    positionPill(ugcFilterBar, ugcFilterPill, initialFilter);
+    const initialFilter = filterBtns.find(function (b) { return b.classList.contains('is-active'); }) || filterBtns[0];
+    applyUgcFilter(initialFilter ? initialFilter.getAttribute('data-ugc-filter') : 'all', initialFilter);
+    requestAnimationFrame(tickCarousel);
+
     window.addEventListener('resize', function () {
       const current = filterBtns.find(function (b) { return b.classList.contains('is-active'); });
       positionPill(ugcFilterBar, ugcFilterPill, current);
+      renderCarousel();
     });
 
     if (ugcDeckPrev) {
       ugcDeckPrev.addEventListener('click', function () {
-        ugcDeck.scrollBy({ left: -280, behavior: prefersReduced ? 'auto' : 'smooth' });
+        if (prefersReduced) {
+          scrollOffset -= PITCH;
+          renderCarousel();
+        } else {
+          velocity = -620;
+        }
       });
     }
     if (ugcDeckNext) {
       ugcDeckNext.addEventListener('click', function () {
-        ugcDeck.scrollBy({ left: 280, behavior: prefersReduced ? 'auto' : 'smooth' });
+        if (prefersReduced) {
+          scrollOffset += PITCH;
+          renderCarousel();
+        } else {
+          velocity = 620;
+        }
       });
     }
   }

@@ -1913,31 +1913,41 @@ body[data-spec-mode="true"]::after {
 }
 
 .ugc-deck {
-  display: flex;
-  gap: 18px;
-  overflow-x: auto;
-  scroll-snap-type: x proximity;
-  padding-bottom: 12px;
-  scrollbar-width: thin;
-  scrollbar-color: var(--line-dark-strong) transparent;
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  height: clamp(260px, 31.5vw, 465px);
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+}
+
+.ugc-deck.is-dragging {
+  cursor: grabbing;
 }
 
 .reel-card {
-  flex: 0 0 236px;
-  scroll-snap-align: start;
-  display: flex;
-  flex-direction: column;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
   text-align: left;
-  gap: 10px;
-  transition: opacity 200ms var(--ease-out), transform 180ms var(--ease-out);
+  padding: 0;
+  border: 0;
+  background: var(--bg-well);
+  overflow: hidden;
+  will-change: transform, clip-path;
+  transition: opacity 200ms var(--ease-out);
 }
 
 .reel-card:active {
-  transform: scale(0.98);
+  opacity: 0.96;
 }
 
 .reel-card.is-hidden {
-  display: none;
+  display: none !important;
 }
 
 .reel-card.is-entering {
@@ -1947,19 +1957,16 @@ body[data-spec-mode="true"]::after {
 @keyframes cardEnter {
   from {
     opacity: 0;
-    transform: translateY(10px) scale(0.985);
   }
   to {
     opacity: 1;
-    transform: translateY(0) scale(1);
   }
 }
 
 .reel-media {
   position: relative;
   width: 100%;
-  aspect-ratio: 9 / 14;
-  border-radius: var(--radius-md);
+  height: 100%;
   overflow: hidden;
   background: var(--bg-well);
 }
@@ -1968,21 +1975,23 @@ body[data-spec-mode="true"]::after {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  pointer-events: none;
   transition: transform 280ms var(--ease-out);
 }
 
 .reel-play-icon {
   position: absolute;
-  right: 12px;
-  bottom: 12px;
-  width: 38px;
-  height: 38px;
+  left: 14px;
+  bottom: 14px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   background: var(--volt);
   color: var(--volt-ink);
   display: grid;
   place-items: center;
   padding-left: 2px;
+  z-index: 2;
   transition: transform 200ms var(--ease-out), background-color 160ms var(--ease-out);
 }
 
@@ -1999,26 +2008,38 @@ body[data-spec-mode="true"]::after {
 .reel-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 55%, rgba(9, 10, 13, 0.78) 100%);
+  background: linear-gradient(180deg, rgba(9, 10, 13, 0.08) 0%, transparent 38%, rgba(9, 10, 13, 0.88) 100%);
+  pointer-events: none;
 }
 
 .reel-meta {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 56px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 3px;
+  z-index: 2;
+  pointer-events: none;
 }
 
 .reel-cat {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
   color: var(--volt);
 }
 
 .reel-title {
   font-weight: 700;
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   color: var(--ink);
-  line-height: 1.3;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .deck-footer {
